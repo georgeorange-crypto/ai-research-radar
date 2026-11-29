@@ -1,7 +1,7 @@
 # AI Research Radar Monthly - 2026-11
 
-- 纳入日报：28 份
-- 跟踪条目：4617；MUST_READ 43；SKIM 136；ARCHIVE 757
+- 纳入日报：29 份
+- 跟踪条目：4619；MUST_READ 43；SKIM 136；ARCHIVE 759
 - 本月高频主方向：Agent / Reasoning / Inference-time Scaling / Planning
 
 ## 本月最重要论文 / 动态
@@ -45,7 +45,7 @@
   - [How to "train" a surgeon? Benchmarking generalist agents in surgical scene understanding](https://arxiv.org/abs/2611.11437v1)
   - [SWEEP-Bench: Do Embodied Policies Act on the Speed They See?](https://arxiv.org/abs/2611.30637v1)
   - [AscendGYM: A Cost-Aware Kernel Optimization Benchmark for Real-World Workloads on Ascend NPUs](https://arxiv.org/abs/2611.17621v1)
-- Agent / Reasoning / Inference-time Scaling / Planning：313 条进入跟踪；高频信号：agent、reasoning、framework、agentic、language model、nlp、robotics、evaluation。
+- Agent / Reasoning / Inference-time Scaling / Planning：314 条进入跟踪；高频信号：agent、reasoning、framework、agentic、language model、nlp、evaluation、robotics。
   - [Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation](https://arxiv.org/abs/2611.27689)
   - [Adversarial Speculative Reasoning Improves Long Horizon Agents](https://arxiv.org/abs/2611.05345)
   - [Adaptive Parallel Reasoning: The Next Paradigm in Efficient Inference Scaling](http://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/)
@@ -99,7 +99,7 @@
   - [Bidirectional Centered Score Matching for Discrete Diffusion Distillation](https://arxiv.org/abs/2611.04279v1)
   - [eDMD: Endpoint Distribution Matching for Few-Step Diffusion Distillation](https://arxiv.org/abs/2611.17194)
   - [NitroFusion2: Bringing Adversarial Loss to the Text Stream of Multimodal Diffusion Transformers](https://arxiv.org/abs/2611.05648v1)
-- Context Compression / Long Context / Memory：35 条进入跟踪；高频信号：attention、long-context、language model、RAG、inference、long context、nlp、KV cache。
+- Context Compression / Long Context / Memory：36 条进入跟踪；高频信号：attention、long-context、language model、RAG、inference、long context、nlp、KV cache。
   - [Teaching LLMs to Update Beliefs for Efficient Long-Horizon Interaction](http://bair.berkeley.edu/blog/2026/07/26/abbel/)
   - [Multi-Branch Transformer](https://arxiv.org/abs/2611.19800)
   - [Factorized Context Attention: From Emulated to Native Grid Probing](https://arxiv.org/abs/2611.32423)

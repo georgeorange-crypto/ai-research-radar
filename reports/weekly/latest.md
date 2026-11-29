@@ -1,8 +1,8 @@
 # AI Research Radar Weekly - 2026-W48
 
 - 日期范围：2026-11-23 至 2026-11-29
-- 纳入日报：6 份
-- 跟踪条目：1209；MUST_READ 12；SKIM 30；ARCHIVE 306
+- 纳入日报：7 份
+- 跟踪条目：1213；MUST_READ 12；SKIM 30；ARCHIVE 310
 
 ## 本周最重要论文 / 动态
 - [ELMO: Emergent Representations In Imitation Learning Via Dynamic Hierarchical Action Chunking](https://arxiv.org/abs/2611.34741v1)（MUST_READ，Embodied Intelligence / VLA / World Models，personal 0.92，global 0.52）
@@ -37,7 +37,7 @@
   - [EgoDepth-Bench: Benchmarking Metric Depth for Egocentric Manipulation](https://arxiv.org/abs/2611.30734v1)
   - [One Ocean, Many Tasks: A Data-Grounded Simulation Suite and Benchmark for Marine Robotics](https://arxiv.org/abs/2611.34925v1)
   - [OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms](https://arxiv.org/abs/2611.34232)
-- Agent / Reasoning / Inference-time Scaling / Planning：80 条进入跟踪；高频信号：agent、reasoning、framework、agentic、language model、evaluation。
+- Agent / Reasoning / Inference-time Scaling / Planning：81 条进入跟踪；高频信号：agent、reasoning、framework、agentic、language model、evaluation。
   - [Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation](https://arxiv.org/abs/2611.27689)
   - [Loupe: Reinforcing Knowledge-Intensive Video Generation Agents](https://arxiv.org/abs/2611.31895)
   - [Adaptive Parallel Reasoning: The Next Paradigm in Efficient Inference Scaling](http://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/)
@@ -55,7 +55,7 @@
   - [Deploying Daybreak Red](https://openai.com/business/learn/deploying-daybreak-red)
   - [CSAIL's Daskalakis wins ACM Grace Murray Hopper Award](https://www.csail.mit.edu/news/csails-daskalakis-wins-acm-grace-murray-hopper-award)
   - [Managing frontier AI risk: From training to deployment](https://openai.com/index/managing-frontier-ai-risk)
-- NLP：39 条进入跟踪；高频信号：nlp、language model、cs.CL、robotics、princeton、natural language processing。
+- NLP：41 条进入跟踪；高频信号：nlp、language model、cs.CL、robotics、princeton、natural language processing。
   - [Trallie: from Free-Form Text to Structured Data with LLMs](https://arxiv.org/abs/2611.30773v1)
   - [Does the Mixer Matter ? Paired-Seed Ablations of Tiny Bilingual Language Models](https://arxiv.org/abs/2611.30623v1)
   - [Fresh Keys, Stale Secrets: Numeric Leakage across Linked LLM Prompts](https://arxiv.org/abs/2611.32864v1)
@@ -103,7 +103,7 @@
   - [Rewirable Circuits in Transformers with Loom Attention](https://arxiv.org/abs/2611.30634)
   - [GlanceNav: Efficient Vision-and-Language Navigation with Streaming Memory and Counterfactual Rewind](https://arxiv.org/abs/2611.30900)
   - [Geometric Context Transformer for Streaming 3D Reconstruction](https://arxiv.org/abs/2604.14141)
-- Context Compression / Long Context / Memory：10 条进入跟踪；高频信号：attention、long-context、inference、nlp、RAG、agent。
+- Context Compression / Long Context / Memory：11 条进入跟踪；高频信号：attention、long-context、RAG、inference、nlp、agent。
   - [Teaching LLMs to Update Beliefs for Efficient Long-Horizon Interaction](http://bair.berkeley.edu/blog/2026/07/26/abbel/)
   - [Factorized Context Attention: From Emulated to Native Grid Probing](https://arxiv.org/abs/2611.32423)
   - [DFly2: Turbocharging Long-Context Speculative Decoding by Sharing the Target's Sparsity](https://arxiv.org/abs/2611.34776v1)
@@ -130,7 +130,7 @@
 - [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)（GitHub / Open Source Projects，stars 265456）
 - [langgenius/dify](https://github.com/langgenius/dify)（GitHub / Open Source Projects，stars 161697）
 - [langchain-ai/langchain](https://github.com/langchain-ai/langchain)（GitHub / Open Source Projects，stars 149993）
-- [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)（GitHub / Open Source Projects，stars 145442）
+- [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)（GitHub / Open Source Projects，stars 146067）
 - [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)（GitHub / Open Source Projects，stars 123632）
 
 ## 下周跟踪建议
