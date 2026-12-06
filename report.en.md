@@ -1,4 +1,4 @@
-# AI Research Radar - 2026-12-05
+# AI Research Radar - 2026-12-06
 
 - Profile: George Research Profile v2
 - Summary mode: single
@@ -16,11 +16,11 @@
 ## 0. Daily Overview
 
 - Most important direction: Embodied Intelligence / VLA / World Models
-- Must Read count: 3 (DuetCrafter: Agentic Hybrid 3D Modeling with Geometric Tools for High-Fidelity Mesh Generation; Fast-RUA: Post-Training a Real-Time Robot-Use Agent; Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning)
-- Skim count: 8 (Autonomous Archery with a Humanoid Robot; Teaching LLMs to Update Beliefs for Efficient Long-Horizon Interaction; Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes; CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning; StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery)
-- Watch count: 12 (BAIR at CoRL 2026; 2026 BAIR Graduate Showcase; Identifying Interactions at Scale for LLMs; Adaptive Parallel Reasoning: The Next Paradigm in Efficient Inference Scaling; TSUMIKI: Local Open-Weight LLMs for Analog IC Layout Behind the Foundry Firewall)
-- Keywords: nlp, inference, agent, agentic, framework, image, language model, environment
-- Judgement: 今日主线: Agentic RL 正从单次结果打分推进到长程轨迹, 环境feedback和策略更新的闭环.
+- Must Read count: 3 (BAIR at NeurIPS 2026; DuetCrafter: Agentic Hybrid 3D Modeling with Geometric Tools for High-Fidelity Mesh Generation; Fast-RUA: Post-Training a Real-Time Robot-Use Agent)
+- Skim count: 8 (Autonomous Archery with a Humanoid Robot; Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning; Teaching LLMs to Update Beliefs for Efficient Long-Horizon Interaction; Fantastic ML Discoveries and Where to Find Them; CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning)
+- Watch count: 12 (BAIR at CoRL 2026; 2026 BAIR Graduate Showcase; How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference; Adaptive Parallel Reasoning: The Next Paradigm in Efficient Inference Scaling; Preference-guided Pareto enhancement for complementary low-light object detection)
+- Keywords: agent, nlp, agentic, attention, benchmark, framework, inference, environment
+- Judgement: 今日主线: 推理时扩展正在从顺序 CoT 转向自适应并行推理与可选择的搜索路径; 同时 Agent memory 的重点从“存更多”转向判断记忆何时失效, 何时需要被新证据覆盖.
 
 ## 1. Core Research Tracks
 
@@ -33,9 +33,9 @@
 - 无。
 
 #### Watch
-- [Identifying Interactions at Scale for LLMs](http://bair.berkeley.edu/blog/2026/03/13/spex/) （关注；AI 系统 / HPC / 分布式训练与推理；个人相关度=0.86；全局热度=0.39；炒作风险=0.00）
-- [TSUMIKI: Local Open-Weight LLMs for Analog IC Layout Behind the Foundry Firewall](https://arxiv.org/abs/2612.03056v1) （关注；AI 系统 / HPC / 分布式训练与推理；个人相关度=0.83；全局热度=0.40；炒作风险=0.00）
 - [USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education](https://arxiv.org/abs/2612.06141v1) （关注；AI 系统 / HPC / 分布式训练与推理；个人相关度=0.83；全局热度=0.39；炒作风险=0.00）
+- [HyperInfraRSI: Evidence-Guided Optimization of Distributed Model Training](https://arxiv.org/abs/2612.05885v1) （关注；AI 系统 / HPC / 分布式训练与推理；个人相关度=0.83；全局热度=0.39；炒作风险=0.00）
+- [TSUMIKI: Local Open-Weight LLMs for Analog IC Layout Behind the Foundry Firewall](https://arxiv.org/abs/2612.03056v1) （关注；AI 系统 / HPC / 分布式训练与推理；个人相关度=0.82；全局热度=0.36；炒作风险=0.00）
 
 ### 1.2 GPU-Centric I/O / Networking / Storage
 
@@ -72,26 +72,26 @@
 #### Watch
 - [HealthOpsBench: Administrative Work in Outpatient Neurology](https://arxiv.org/abs/2612.06078v1) （关注；Agent 运行时 / RL 基础设施 / 调度；个人相关度=0.80；全局热度=0.38；炒作风险=0.00）
 - [FireAnt: Efficient on-device agentic phone control](https://arxiv.org/abs/2612.06285v1) （关注；Agent 运行时 / RL 基础设施 / 调度；个人相关度=0.78；全局热度=0.40；炒作风险=0.00）
-- [TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute](https://arxiv.org/abs/2612.04874) （关注；Agent 运行时 / RL 基础设施 / 调度；个人相关度=0.77；全局热度=0.50；炒作风险=0.00）
+- [TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute](https://arxiv.org/abs/2612.04874) （关注；Agent 运行时 / RL 基础设施 / 调度；个人相关度=0.76；全局热度=0.47；炒作风险=0.00）
 
 ### 1.5 Embodied Intelligence / VLA / World Models
 
 #### Must Read
-##### 1. [Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning](https://arxiv.org/abs/2612.06293v1)
+##### 1. [BAIR at NeurIPS 2026](https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/)
 - Reading tier: MUST_READ
-- Source: arXiv AI/ML/NLP/Vision/Robotics (primary; role=paper_source)
-- Published: 2026-12-03T18:56:49+00:00
+- Source: BAIR Blog (primary; role=机构权威来源)
+- Published: 2026-12-04T09:00:00+00:00
 - Primary track: Embodied Intelligence / VLA / World Models
-- Secondary tags: CV, Agent Runtime / RL Infrastructure / Scheduling, Agent / 推理 / 推理时扩展 / 规划, NLP
-- Grounding level: abstract only
-- Scores: personal=0.86, global=0.50, credibility=1.00, evidence=1.00, hype_risk=0.00, feedback=0.00
-- Project relevance: skyfs=0.00, schedagent=0.00, verl_infrastructure=0.00, embodied_intelligence=0.00
-- What it is: Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning: 研究论文, 方向为“Embodied Intelligence / VLA / World Models”; 主要线索: VLM, attention, clip, cs.AI.
-- Problem: 它关注“Embodied Intelligence / VLA / World Models”里的 VLM, attention, clip, cs.AI 等问题.
-- Method/contribution: 摘要可确认它提出或引入了 VLM, attention, clip, cs.AI; 具体训练设置, 指标和消融细节需读原文确认.
-- Why important to George: Reading tier: MUST_READ editorial_priority: 0.80 schedule deep read today. personal: 0.86, relevance: 1.00.
+- Secondary tags: Agent / 推理 / 推理时扩展 / 规划, AI Systems / HPC / Distributed Training & Inference, 上下文压缩 / 长上下文 / 记忆, CV
+- Grounding level: full text
+- Scores: personal=1.00, global=0.53, credibility=1.00, evidence=0.95, hype_risk=0.00, feedback=0.00
+- Project relevance: skyfs=0.00, schedagent=0.00, verl_infrastructure=0.00, embodied_intelligence=1.00
+- What it is: BAIR at NeurIPS 2026 是一篇围绕 Embodied Intelligence / VLA / World Models 的研究或技术文章; 当前本地摘要依据全文抓取内容和关键词进行归纳, 核心线索包括: AI systems, RAG, VLA, agent.
+- Problem: 它关注 Embodied Intelligence / VLA / World Models 中尚未被充分解决的建模, 推理, 系统或评测问题; 具体问题需要结合原文上下文进一步确认.
+- Method/contribution: 它的贡献需要按正文脉络理解: 先界定问题, 再给出方法, 系统设计, 实验观察或研究范式, 而不是只用关键词归类.
+- Why important to George: 该来源具备全文依据, 适合用作当天判断 Embodied Intelligence / VLA / World Models 方向变化的实质材料; personal=1.00, relevance=1.00.
 - Suggested action: read_pdf
-- Matched keywords: VLM, attention, clip, cs.AI, cs.CV, image, language model, nlp
+- Matched keywords: AI systems, RAG, VLA, agent, agent benchmark, agentic, ai systems, alignment
 
 #### Skim
 ##### 1. [Autonomous Archery with a Humanoid Robot](https://arxiv.org/abs/2612.06032v1)
@@ -110,26 +110,26 @@
 - Suggested action: skim
 - Matched keywords: alignment, cs.RO, environment, evaluation, humanoid, nlp, release, robot
 
-##### 2. [Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes](https://arxiv.org/abs/2612.06255v1)
+##### 2. [Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning](https://arxiv.org/abs/2612.06293v1)
 - Reading tier: SKIM
 - Source: arXiv AI/ML/NLP/Vision/Robotics (primary; role=paper_source)
-- Published: 2026-12-03T18:44:55+00:00
+- Published: 2026-12-03T18:56:49+00:00
 - Primary track: Embodied Intelligence / VLA / World Models
-- Secondary tags: AI Systems / HPC / Distributed Training & Inference, CV, 其他亮点, NLP
+- Secondary tags: CV, Agent Runtime / RL Infrastructure / Scheduling, Agent / 推理 / 推理时扩展 / 规划, NLP
 - Grounding level: abstract only
-- Scores: personal=0.83, global=0.49, credibility=1.00, evidence=1.00, hype_risk=0.00, feedback=0.00
+- Scores: personal=0.86, global=0.50, credibility=1.00, evidence=1.00, hype_risk=0.00, feedback=0.00
 - Project relevance: skyfs=0.00, schedagent=0.00, verl_infrastructure=0.00, embodied_intelligence=0.00
-- What it is: Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes: 研究论文, 方向为“Embodied Intelligence / VLA / World Models”; 主要线索: cluster, cs.CV, cs.RO, gpu.
-- Problem: 它关注“Embodied Intelligence / VLA / World Models”里的 cluster, cs.CV, cs.RO, gpu 等问题.
-- Method/contribution: 摘要可确认它提出或引入了 cluster, cs.CV, cs.RO, gpu; 具体训练设置, 指标和消融细节需读原文确认.
-- Why important to George: Reading tier: SKIM editorial_priority: 0.78 今天快速扫读. personal: 0.83, relevance: 0.94.
+- What it is: Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning: 研究论文, 方向为“Embodied Intelligence / VLA / World Models”; 主要线索: VLM, attention, clip, cs.AI.
+- Problem: 它关注“Embodied Intelligence / VLA / World Models”里的 VLM, attention, clip, cs.AI 等问题.
+- Method/contribution: 摘要可确认它提出或引入了 VLM, attention, clip, cs.AI; 具体训练设置, 指标和消融细节需读原文确认.
+- Why important to George: Reading tier: SKIM editorial_priority: 0.80 今天快速扫读. personal: 0.86, relevance: 1.00.
 - Suggested action: skim
-- Matched keywords: cluster, cs.CV, cs.RO, gpu, image, nlp, optimization, robotics
+- Matched keywords: VLM, attention, clip, cs.AI, cs.CV, image, language model, nlp
 
 #### Watch
-- [BAIR at CoRL 2026](http://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/) （关注；具身智能 / VLA / 世界模型；个人相关度=0.98；全局热度=0.44；炒作风险=0.00）
-- [2026 BAIR Graduate Showcase](http://bair.berkeley.edu/blog/2026/07/01/grads-2026/) （关注；具身智能 / VLA / 世界模型；个人相关度=0.97；全局热度=0.41；炒作风险=0.00）
-- [Preference-guided Pareto enhancement for complementary low-light object detection](https://arxiv.org/abs/2612.06155v1) （关注；具身智能 / VLA / 世界模型；个人相关度=0.83；全局热度=0.40；炒作风险=0.00）
+- [BAIR at CoRL 2026](https://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/) （关注；具身智能 / VLA / 世界模型；个人相关度=0.98；全局热度=0.44；炒作风险=0.00）
+- [2026 BAIR Graduate Showcase](https://bair.berkeley.edu/blog/2026/07/01/grads-2026/) （关注；具身智能 / VLA / 世界模型；个人相关度=0.97；全局热度=0.41；炒作风险=0.00）
+- [How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference](https://bair.berkeley.edu/blog/2026/12/02/peel/) （关注；具身智能 / VLA / 世界模型；个人相关度=0.85；全局热度=0.47；炒作风险=0.00）
 
 ## 2. Supporting AI Foundations
 
@@ -137,7 +137,7 @@
 - [Reconsolidatable Streaming 3D Reconstruction](https://arxiv.org/abs/2611.36099) （关注；上下文压缩 / 长上下文 / 记忆；个人相关度=0.62；全局热度=0.41；炒作风险=0.00）
 
 ### Generic Agents / Reasoning
-- [Adaptive Parallel Reasoning: The Next Paradigm in Efficient Inference Scaling](http://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/) （关注；Agent / 推理 / 推理时扩展 / 规划；个人相关度=0.85；全局热度=0.38；炒作风险=0.00）
+- [Adaptive Parallel Reasoning: The Next Paradigm in Efficient Inference Scaling](https://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/) （关注；Agent / 推理 / 推理时扩展 / 规划；个人相关度=0.85；全局热度=0.38；炒作风险=0.00）
 - [SleepVLM: A Rule-Grounded Vision-Language Model for Auditable Sleep Staging](https://arxiv.org/abs/2603.26738) （关注；Agent / 推理 / 推理时扩展 / 规划；个人相关度=0.76；全局热度=0.48；炒作风险=0.00）
 - [ZoomLynx: Learning to Zoom In on What Matters](https://arxiv.org/abs/2611.40816) （关注；Agent / 推理 / 推理时扩展 / 规划；个人相关度=0.75；全局热度=0.49；炒作风险=0.00）
 
@@ -267,7 +267,7 @@
 - 建议行动：skim
 
 ### Other Benchmarks
-- 其余 7 个只进入附录标题列表：reports/appendix/2026-12-05-benchmarks.md
+- 其余 6 个只进入附录标题列表：reports/appendix/2026-12-06-benchmarks.md
 
 ## 5. GitHub / Open Source Projects
 
@@ -291,7 +291,7 @@
 ##### 2. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
 - Reading tier: clone_and_run
 - Source: GitHub AI Research Projects (aggregator; role=code_actionability)
-- Published: 2026-12-05T03:42:44+00:00
+- Published: 2026-12-06T03:23:57+00:00
 - Primary track: GitHub / 开源项目推荐
 - Secondary tags: AI Systems / HPC / Distributed Training & Inference, Agent Runtime / RL Infrastructure / Scheduling, 工具库
 - Grounding level: repo README
@@ -304,21 +304,21 @@
 - Suggested action: clone_and_run
 - Matched keywords: GPU cluster, agent, cluster, github, github.com, gpu, open-source
 
-##### 3. [NVIDIA/Model-Optimizer](https://github.com/NVIDIA/Model-Optimizer)
+##### 3. [langgenius/dify](https://github.com/langgenius/dify)
 - Reading tier: clone_and_run
 - Source: GitHub AI Research Projects (aggregator; role=code_actionability)
-- Published: 2026-12-05T03:12:35+00:00
+- Published: 2026-12-06T03:19:22+00:00
 - Primary track: GitHub / 开源项目推荐
-- Secondary tags: Model Compression, Quantization, 工具库
+- Secondary tags: Agent / 推理 / 推理时扩展 / 规划, 上下文压缩 / 长上下文 / 记忆, Agent Runtime / RL Infrastructure / Scheduling, 工具库
 - Grounding level: repo README
-- Scores: personal=0.78, global=0.62, credibility=0.89, evidence=0.69, hype_risk=0.00, feedback=0.00
+- Scores: personal=0.74, global=0.62, credibility=0.89, evidence=0.69, hype_risk=0.00, feedback=0.00
 - Project relevance: skyfs=0.00, schedagent=0.00, verl_infrastructure=0.00, embodied_intelligence=0.00
-- What it is: NVIDIA/Model-Optimizer: 开源项目, 方向为“GitHub / 开源项目推荐”; 主要线索: architecture, checkpoint, distillation, github.
-- Problem: 它关注“GitHub / 开源项目推荐”里的 architecture, checkpoint, distillation, github 等问题.
+- What it is: langgenius/dify: 开源项目, 方向为“GitHub / 开源项目推荐”; 主要线索: RAG, agent, agentic, framework.
+- Problem: 它关注“GitHub / 开源项目推荐”里的 RAG, agent, agentic, framework 等问题.
 - Method/contribution: 这是代码仓库条目; 优先检查 README, 示例, 许可证和是否有可复现实验入口.
-- Why important to George: Reading tier: 克隆运行 editorial_priority: 0.33 按 GitHub 项目动作处理. personal: 0.78, relevance: 0.87.
+- Why important to George: Reading tier: 克隆运行 editorial_priority: 0.32 按 GitHub 项目动作处理. personal: 0.74, relevance: 0.79.
 - Suggested action: clone_and_run
-- Matched keywords: architecture, checkpoint, distillation, github, github.com, inference, library, open-source
+- Matched keywords: RAG, agent, agentic, framework, github, github.com, open-source, repository
 
 ### Paper-linked Repos
 ##### 1. [Paritok-official/paritok-4b-v1](https://github.com/Paritok-official/paritok-4b-v1)
@@ -385,36 +385,36 @@
 
 ## 7. University / Lab Radar
 
+- [BAIR at NeurIPS 2026](https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/)
+  - 学校 / 实验室：UC Berkeley
+  - 类型：seminar
+  - 为什么值得关注：institution_signal 0.96，authority_score 0.96
+  - 与我的研究方向关系：具身智能 / VLA / 世界模型，personal 1.00
+  - 建议行动：read_pdf
 - [Autonomous Archery with a Humanoid Robot](https://arxiv.org/abs/2612.06032v1)
   - 学校 / 实验室：Harbin Institute of Technology
   - 类型：paper
   - 为什么值得关注：institution_signal 0.96，authority_score 0.96
   - 与我的研究方向关系：具身智能 / VLA / 世界模型，personal 0.87
   - 建议行动：skim
-- [Identifying Interactions at Scale for LLMs](http://bair.berkeley.edu/blog/2026/03/13/spex/)
-  - 学校 / 实验室：UC Berkeley
-  - 类型：project
-  - 为什么值得关注：institution_signal 0.96，authority_score 0.96
-  - 与我的研究方向关系：AI 系统 / HPC / 分布式训练与推理，personal 0.86
-  - 建议行动：watch
 - [Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning](https://arxiv.org/abs/2612.06293v1)
   - 学校 / 实验室：Harbin Institute of Technology
   - 类型：paper
   - 为什么值得关注：institution_signal 0.96，authority_score 0.96
   - 与我的研究方向关系：具身智能 / VLA / 世界模型，personal 0.86
-  - 建议行动：read_pdf
-- [Adaptive Parallel Reasoning: The Next Paradigm in Efficient Inference Scaling](http://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/)
+  - 建议行动：skim
+- [Adaptive Parallel Reasoning: The Next Paradigm in Efficient Inference Scaling](https://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/)
   - 学校 / 实验室：UC Berkeley
   - 类型：dataset
   - 为什么值得关注：institution_signal 0.96，authority_score 0.96
   - 与我的研究方向关系：Agent / 推理 / 推理时扩展 / 规划，personal 0.85
   - 建议行动：watch
-- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
-  - 学校 / 实验室：MIT
-  - 类型：project
+- [How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference](https://bair.berkeley.edu/blog/2026/12/02/peel/)
+  - 学校 / 实验室：UC Berkeley
+  - 类型：blog
   - 为什么值得关注：institution_signal 0.96，authority_score 0.96
-  - 与我的研究方向关系：GitHub / 开源项目推荐，personal 0.81
-  - 建议行动：clone_and_run
+  - 与我的研究方向关系：具身智能 / VLA / 世界模型，personal 0.85
+  - 建议行动：watch
 
 ## 8. Company Research Radar
 
@@ -460,12 +460,12 @@
 - topic_tags：agents、planning
 - 关联方向：Agent / Reasoning / Inference-time Scaling / Planning
 - 为什么经典：ReAct 把推理轨迹和行动轨迹放在同一循环中，是今天 tool use、web agent、GUI agent 和长程任务规划的经典起点。
-- 今日新论文继承了什么问题：Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning；DuetCrafter: Agentic Hybrid 3D Modeling with Geometric Tools for High-Fidelity Mesh Generation；Fast-RUA: Post-Training a Real-Time Robot-Use Agent 继承了经典 agent 论文中的问题：如何把推理、行动、工具调用和环境反馈组织成可检查的轨迹。
+- 今日新论文继承了什么问题：BAIR at NeurIPS 2026；DuetCrafter: Agentic Hybrid 3D Modeling with Geometric Tools for High-Fidelity Mesh Generation；Fast-RUA: Post-Training a Real-Time Robot-Use Agent 继承了经典 agent 论文中的问题：如何把推理、行动、工具调用和环境反馈组织成可检查的轨迹。
 - 它挑战了什么经典假设：它挑战固定单轨迹、人工指定控制流或只看任务成功率的假设，转向并行、自适应和轨迹级评估。
 - 它推进到什么新场景：新场景扩展到长程规划、agentic RL、支付/网页/GUI workflow 与并行推理执行。
 - 预备知识：熟悉 prompting、chain-of-thought 和基础强化学习任务表述。
 - 相关今日条目：
-  - [Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning](https://arxiv.org/abs/2612.06293v1)（Embodied Intelligence / VLA / World Models；连接词：reasoning）
+  - [BAIR at NeurIPS 2026](https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/)（Embodied Intelligence / VLA / World Models；连接词：llm agent、planning、reasoning）
   - [DuetCrafter: Agentic Hybrid 3D Modeling with Geometric Tools for High-Fidelity Mesh Generation](https://arxiv.org/abs/2612.06105v1)（Embodied Intelligence / VLA / World Models；连接词：reasoning）
   - [Fast-RUA: Post-Training a Real-Time Robot-Use Agent](https://arxiv.org/abs/2612.06021v1)（Embodied Intelligence / VLA / World Models；连接词：long-horizon、reasoning）
 
@@ -476,20 +476,21 @@
 ## 13. Source Health
 
 - OpenReview：错误（0 条） - 返回内容为空或不是合法 JSON: line 1 column 1 (char 0)
-- GitHub AI Research Projects：time budget exhausted（26 条） - 时间预算已耗尽 after 26 items
+- GitHub AI Research Projects：time budget exhausted（22 条） - 时间预算已耗尽 after 22 items
 - The Batch by DeepLearning.AI：错误（0 条） - 403 Client Error: Forbidden for url: https://www.deeplearning.ai/the-batch
+- Latent Space：0 items（0 条） - fetch completed with 0 items
 
 ## 14. Collection Notes
 
-- Generated at: 2026-12-05T03:48:13.556940+00:00
-- Source count: 32
-- Raw item count: 689
-- Dedup item count: 568
+- Generated at: 2026-12-06T03:27:12.250277+00:00
+- Source count: 31
+- Raw item count: 671
+- Dedup item count: 549
 - API requests total: 3
 - API requests by provider: deepseek:2, kimi:1
 - Cache hits: 0
 - Cache misses: 2
-- Benchmark appendix: reports/appendix/2026-12-05-benchmarks.md
+- Benchmark appendix: reports/appendix/2026-12-06-benchmarks.md
 
-- Report path: reports/daily/2026/12/2026-12-05.md
-- 上一份报告链接：reports/daily/2026/12/2026-12-04.md
+- Report path: reports/daily/2026/12/2026-12-06.md
+- 上一份报告链接：reports/daily/2026/12/2026-12-05.md

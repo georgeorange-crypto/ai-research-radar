@@ -1,10 +1,11 @@
 # AI Research Radar Monthly - 2026-12
 
-- 纳入日报：4 份
-- 跟踪条目：976；MUST_READ 9；SKIM 23；ARCHIVE 279
+- 纳入日报：5 份
+- 跟踪条目：987；MUST_READ 10；SKIM 25；ARCHIVE 281
 - 本月高频主方向：Embodied Intelligence / VLA / World Models
 
 ## 本月最重要论文 / 动态
+- [BAIR at NeurIPS 2026](https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/)（MUST_READ，Embodied Intelligence / VLA / World Models，score 1.00）
 - [2026 BAIR Graduate Showcase](http://bair.berkeley.edu/blog/2026/07/01/grads-2026/)（MUST_READ，Embodied Intelligence / VLA / World Models，score 0.97）
 - [Autonomous Archery with a Humanoid Robot](https://arxiv.org/abs/2612.06032v1)（MUST_READ，Embodied Intelligence / VLA / World Models，score 0.88）
 - [T-Lens: Explainable Tool-Call Withholding Beyond Uncertainty](https://arxiv.org/abs/2611.41747v1)（MUST_READ，Embodied Intelligence / VLA / World Models，score 0.87）
@@ -17,29 +18,28 @@
 - [Self-Evolve Safely: Quantifying and Mitigating Misevolution in Multimodal Agents with Uncertainty and Intent](https://arxiv.org/abs/2612.02376v1)（SKIM，Agent / Reasoning / Inference-time Scaling / Planning，score 0.87）
 - [From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training](https://arxiv.org/abs/2612.05163)（SKIM，Agent / Reasoning / Inference-time Scaling / Planning，score 0.86）
 - [Teaching LLMs to Update Beliefs for Efficient Long-Horizon Interaction](http://bair.berkeley.edu/blog/2026/07/26/abbel/)（SKIM，Context Compression / Long Context / Memory，score 0.86）
+- [Teaching LLMs to Update Beliefs for Efficient Long-Horizon Interaction](https://bair.berkeley.edu/blog/2026/07/26/abbel/)（SKIM，Context Compression / Long Context / Memory，score 0.86）
 - [Vision in the Era of Agents: Toward Recursive Self-Improvement](https://arxiv.org/abs/2611.41879v1)（SKIM，Agent / Reasoning / Inference-time Scaling / Planning，score 0.85）
 - [Half a Bit per Parameter: How Much Optimizer State Does Training Need to Survive a Failed GPU?](https://arxiv.org/abs/2612.00416v1)（SKIM，AI Systems / HPC / Distributed Training & Inference，score 0.84）
 - [Robust Binary-Compressed Communication in Distributed Learning and the Optimality of SignSGD](https://arxiv.org/abs/2612.02170v1)（SKIM，Compression / Reliability for AI Infrastructure，score 0.84）
 - [STORK: STeps Or Reduced-precision Kernels?](https://arxiv.org/abs/2612.02199v1)（SKIM，Embodied Intelligence / VLA / World Models，score 0.84）
 - [Are AI Watermarks Valid?](https://arxiv.org/abs/2611.41706v1)（SKIM，Embodied Intelligence / VLA / World Models，score 0.84）
-- [Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes](https://arxiv.org/abs/2612.06255v1)（SKIM，Embodied Intelligence / VLA / World Models，score 0.83）
-- [Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation](https://arxiv.org/abs/2611.41909v1)（SKIM，Agent / Reasoning / Inference-time Scaling / Planning，score 0.82）
-- [Two Bits per Weight, One Demo per Task: Data-Efficient W2A4 Quantization of VLA Models](https://arxiv.org/abs/2611.41603v1)（SKIM，Embodied Intelligence / VLA / World Models，score 0.81）
+- [Fantastic ML Discoveries and Where to Find Them](https://bair.berkeley.edu/blog/2026/12/05/fantasticml/)（SKIM，Embodied Intelligence / VLA / World Models，score 0.84）
 
 ## 分方向趋势
-- Embodied Intelligence / VLA / World Models：274 条进入跟踪；高频信号：nlp、robotics、cs.CV、cs.AI、framework、cs.RO、image、cs.LG。
+- Embodied Intelligence / VLA / World Models：279 条进入跟踪；高频信号：nlp、robotics、cs.CV、cs.AI、framework、cs.RO、image、cs.LG。
+  - [BAIR at NeurIPS 2026](https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/)
   - [2026 BAIR Graduate Showcase](http://bair.berkeley.edu/blog/2026/07/01/grads-2026/)
   - [Autonomous Archery with a Humanoid Robot](https://arxiv.org/abs/2612.06032v1)
   - [T-Lens: Explainable Tool-Call Withholding Beyond Uncertainty](https://arxiv.org/abs/2611.41747v1)
   - [Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning](https://arxiv.org/abs/2612.06293v1)
-  - [Echo4DMesh: Temporally Consistent 4D Cardiac Mesh Reconstruction from Sparse Echocardiography](https://arxiv.org/abs/2611.41753v1)
-- AI Systems / HPC / Distributed Training & Inference：270 条进入跟踪；高频信号：HPC、data path、systems、cs.LG、cs.DC、framework、cs.AR、nlp。
+- AI Systems / HPC / Distributed Training & Inference：272 条进入跟踪；高频信号：HPC、data path、systems、cs.LG、cs.DC、framework、cs.AR、nlp。
   - [Half a Bit per Parameter: How Much Optimizer State Does Training Need to Survive a Failed GPU?](https://arxiv.org/abs/2612.00416v1)
   - [sail-x86: Formalizing x86-64 for Full-System Execution and Machine-Code Verification](https://arxiv.org/abs/2611.40606v1)
   - [Identifying Interactions at Scale for LLMs](http://bair.berkeley.edu/blog/2026/03/13/spex/)
   - [Fast to Start, Slow to Finish: Revisiting Position-Independent Caching for Reasoning Models](https://arxiv.org/abs/2611.41720v1)
   - [USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education](https://arxiv.org/abs/2612.06141v1)
-- Agent / Reasoning / Inference-time Scaling / Planning：79 条进入跟踪；高频信号：reasoning、agent、language model、agentic、framework、benchmark、evaluation、nlp。
+- Agent / Reasoning / Inference-time Scaling / Planning：80 条进入跟踪；高频信号：reasoning、agent、agentic、language model、framework、evaluation、benchmark、nlp。
   - [Self-Evolve Safely: Quantifying and Mitigating Misevolution in Multimodal Agents with Uncertainty and Intent](https://arxiv.org/abs/2612.02376v1)
   - [From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training](https://arxiv.org/abs/2612.05163)
   - [Vision in the Era of Agents: Toward Recursive Self-Improvement](https://arxiv.org/abs/2611.41879v1)
@@ -51,13 +51,13 @@
   - [OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory](https://arxiv.org/abs/2611.41580v1)
   - [GameRecreationBench: Can Multimodal Coding Agents Recreate Games through Interactive Play?](https://arxiv.org/abs/2611.41733v1)
   - [EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability](https://arxiv.org/abs/2612.01881)
-- Institutional Updates：62 条进入跟踪；高频信号：openai.com、anthropic.com、deepmind.google、research.google、meta.com、nvidia.com、partnership、university。
+- Institutional Updates：63 条进入跟踪；高频信号：openai.com、anthropic.com、deepmind.google、research.google、meta.com、nvidia.com、partnership、university。
   - [OpenAI and AWS expand partnership at re:Invent](https://openai.com/index/openai-aws-reinvent-2026)
   - [Expanding our partnership with GSA to bring Claude to all levels of government](https://www.anthropic.com/news/expanding-partnership-gsa)
   - [Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust](https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust)
   - [Announcements](https://www.anthropic.com/news/announcements)
   - [Sierra completes 3 months of work in 2 days with Codex](https://openai.com/business/customer-stories/sierra-internal-ai-codex)
-- Other Highlights：60 条进入跟踪；高频信号：stanford.edu、cmu.edu、openai.com、safety、microsoft.com、open-source、security、systems。
+- Other Highlights：61 条进入跟踪；高频信号：stanford.edu、cmu.edu、openai.com、safety、security、microsoft.com、open-source、systems。
   - [MIT simulator lets users design wide range of functional soft robots](https://www.csail.mit.edu/news/mit-simulator-lets-users-design-wide-range-functional-soft-robots)
   - [How we measure alignment](https://openai.com/index/how-we-measure-alignment)
   - [OpenAI and Cisco introduce Shirudo](https://openai.com/index/introducing-shirudo)
@@ -99,12 +99,12 @@
   - [XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving](https://arxiv.org/abs/2612.05921v1)
   - [CXL Is All You Need for Real-Time Quantum Error Correction](https://arxiv.org/abs/2612.00193v1)
   - [KVSeal: Serving Long-Context LLMs with Losslessly Compressed KV Caches](https://arxiv.org/abs/2611.40469v1)
-- Context Compression / Long Context / Memory：10 条进入跟踪；高频信号：attention、long-context、inference、agent、KV cache、visual、context window、multimodal。
+- Context Compression / Long Context / Memory：11 条进入跟踪；高频信号：attention、long-context、agent、inference、belief update、berkeley.edu、communication、compression。
   - [Teaching LLMs to Update Beliefs for Efficient Long-Horizon Interaction](http://bair.berkeley.edu/blog/2026/07/26/abbel/)
+  - [Teaching LLMs to Update Beliefs for Efficient Long-Horizon Interaction](https://bair.berkeley.edu/blog/2026/07/26/abbel/)
   - [FastFrames: Video Generation at Interactive Latency](https://machinelearning.apple.com/research/fastframes-video-generation)
   - [Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory](https://arxiv.org/abs/2611.40926)
   - [Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents](https://arxiv.org/abs/2612.01681)
-  - [Reconsolidatable Streaming 3D Reconstruction](https://arxiv.org/abs/2611.36099)
 - Model Architecture：8 条进入跟踪；高频信号：architecture、attention、diffusion、language model、transformer、recurrent、evaluation、github。
   - [Diffusion Large Language Models as Judges: Accuracy, Latency and Biases](https://arxiv.org/abs/2611.36705)
   - [Geometric Context Transformer for Streaming 3D Reconstruction](https://arxiv.org/abs/2604.14141)
@@ -152,7 +152,7 @@
 - [wilpel/caveman-compression](https://github.com/wilpel/caveman-compression)（GitHub / Open Source Projects，stars 1122）
 
 ## 月度判断
-- Embodied Intelligence / VLA / World Models：本月可继续沿着 [2026 BAIR Graduate Showcase](http://bair.berkeley.edu/blog/2026/07/01/grads-2026/) 追踪。
+- Embodied Intelligence / VLA / World Models：本月可继续沿着 [BAIR at NeurIPS 2026](https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/) 追踪。
 - AI Systems / HPC / Distributed Training & Inference：本月可继续沿着 [Half a Bit per Parameter: How Much Optimizer State Does Training Need to Survive a Failed GPU?](https://arxiv.org/abs/2612.00416v1) 追踪。
 - Agent / Reasoning / Inference-time Scaling / Planning：本月可继续沿着 [Self-Evolve Safely: Quantifying and Mitigating Misevolution in Multimodal Agents with Uncertainty and Intent](https://arxiv.org/abs/2612.02376v1) 追踪。
 - Benchmark / Dataset / Evaluation：本月可继续沿着 [Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents](https://arxiv.org/abs/2612.02456v1) 追踪。
