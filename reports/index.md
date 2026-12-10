@@ -2,6 +2,7 @@
 
 | 日期 | 今日 Must Read 数量 | 今日主要方向 | 链接 |
 |---|---:|---|---|
+| 2026-12-10 | 3 | Embodied Intelligence / VLA / World Models | [2026-12-10.md](daily/2026/12/2026-12-10.md) |
 | 2026-12-09 | 3 | Embodied Intelligence / VLA / World Models | [2026-12-09.md](daily/2026/12/2026-12-09.md) |
 | 2026-12-08 | 3 | Embodied Intelligence / VLA / World Models | [2026-12-08.md](daily/2026/12/2026-12-08.md) |
 | 2026-12-07 | 2 | Embodied Intelligence / VLA / World Models | [2026-12-07.md](daily/2026/12/2026-12-07.md) |
