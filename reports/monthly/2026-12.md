@@ -1,7 +1,7 @@
 # AI Research Radar Monthly - 2026-12
 
-- 纳入日报：10 份
-- 跟踪条目：2089；MUST_READ 24；SKIM 51；ARCHIVE 390
+- 纳入日报：11 份
+- 跟踪条目：2099；MUST_READ 27；SKIM 52；ARCHIVE 398
 - 本月高频主方向：Embodied Intelligence / VLA / World Models
 
 ## 本月最重要论文 / 动态
@@ -15,6 +15,7 @@
 - [DualSize: GPU-Batched Primal-Dual Gate Sizing and Buffering Across All Eight Public ISPD 2026 Benchmarks](https://arxiv.org/abs/2612.10129v1)（MUST_READ，AI Systems / HPC / Distributed Training & Inference，score 0.86）
 - [Echo4DMesh: Temporally Consistent 4D Cardiac Mesh Reconstruction from Sparse Echocardiography](https://arxiv.org/abs/2611.41753v1)（MUST_READ，Embodied Intelligence / VLA / World Models，score 0.86）
 - [Beyond Brute-Force AutoML: An AI-Driven Autonomous Method for Time-Series Model Discovery](https://arxiv.org/abs/2612.07372v1)（MUST_READ，Agent Runtime / RL Infrastructure / Scheduling，score 0.86）
+- [Code as Pixels: Language Model Programs for Better Image Diffusion](https://arxiv.org/abs/2612.17346v1)（MUST_READ，Embodied Intelligence / VLA / World Models，score 0.86）
 - [MobileRUA: An Agent Framework for Household Mobile Manipulation](https://arxiv.org/abs/2612.14377)（MUST_READ，Embodied Intelligence / VLA / World Models，score 0.86）
 - [Authorizing Agent Tool Calls on Clean Model State](https://arxiv.org/abs/2612.15274v1)（MUST_READ，AI Systems / HPC / Distributed Training & Inference，score 0.86）
 - [DuetCrafter: Agentic Hybrid 3D Modeling with Geometric Tools for High-Fidelity Mesh Generation](https://arxiv.org/abs/2612.06105v1)（MUST_READ，Embodied Intelligence / VLA / World Models，score 0.86）
@@ -24,7 +25,6 @@
 - [FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs](https://arxiv.org/abs/2612.15379v1)（MUST_READ，Compression / Reliability for AI Infrastructure，score 0.85）
 - [Quantised GBP: Information Theoretic Compression For Multi-Robot Communication](https://arxiv.org/abs/2612.17096v1)（MUST_READ，Compression / Reliability for AI Infrastructure，score 0.85）
 - [VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments](https://arxiv.org/abs/2612.11416v1)（MUST_READ，Embodied Intelligence / VLA / World Models，score 0.85）
-- [MobileMambaV2: Scaling Multi-Receptive Visual Mamba Networks](https://arxiv.org/abs/2612.13492v1)（MUST_READ，Embodied Intelligence / VLA / World Models，score 0.85）
 
 ## 分方向趋势
 - AI Systems / HPC / Distributed Training & Inference：671 条进入跟踪；高频信号：HPC、data path、systems、cs.LG、cs.DC、nlp、robotics、framework。
@@ -33,7 +33,7 @@
   - [Half a Bit per Parameter: How Much Optimizer State Does Training Need to Survive a Failed GPU?](https://arxiv.org/abs/2612.00416v1)
   - [PRISM: Workload-Aware Autonomous Network Fault Recovery for Hyperscale AI Training Fabrics](https://arxiv.org/abs/2612.06953v1)
   - [sail-x86: Formalizing x86-64 for Full-System Execution and Machine-Code Verification](https://arxiv.org/abs/2611.40606v1)
-- Embodied Intelligence / VLA / World Models：668 条进入跟踪；高频信号：nlp、robotics、cs.CV、cs.AI、framework、cs.RO、image、cs.LG。
+- Embodied Intelligence / VLA / World Models：669 条进入跟踪；高频信号：nlp、robotics、cs.CV、cs.AI、framework、cs.RO、image、cs.LG。
   - [BAIR at NeurIPS 2026](https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/)
   - [2026 BAIR Graduate Showcase](http://bair.berkeley.edu/blog/2026/07/01/grads-2026/)
   - [VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models](https://arxiv.org/abs/2612.13611v1)
@@ -45,13 +45,13 @@
   - [From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking](https://arxiv.org/abs/2612.17179v1)
   - [Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents](https://arxiv.org/abs/2612.02456v1)
   - [A Benchmark for Zero-Shot Temporal Action Detection with Multimodal Large Language Models](https://arxiv.org/abs/2612.15254v1)
-- Agent / Reasoning / Inference-time Scaling / Planning：136 条进入跟踪；高频信号：agent、reasoning、framework、agentic、language model、nlp、benchmark、cs.AI。
+- Agent / Reasoning / Inference-time Scaling / Planning：138 条进入跟踪；高频信号：agent、reasoning、framework、agentic、language model、nlp、benchmark、cs.AI。
   - [Self-Evolve Safely: Quantifying and Mitigating Misevolution in Multimodal Agents with Uncertainty and Intent](https://arxiv.org/abs/2612.02376v1)
   - [Skill-Routed Agentic Delegation for Tool-Integrated Visual Reasoning](https://arxiv.org/abs/2612.11154)
   - [ATLAS: Agentic ASR Tuning for Research Labor Scaling](https://arxiv.org/abs/2612.17287v1)
   - [From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training](https://arxiv.org/abs/2612.05163)
   - [ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration](https://arxiv.org/abs/2612.10424)
-- Institutional Updates：73 条进入跟踪；高频信号：openai.com、anthropic.com、deepmind.google、research.google、meta.com、nvidia.com、partnership、university。
+- Institutional Updates：77 条进入跟踪；高频信号：openai.com、deepmind.google、anthropic.com、research.google、meta.com、nvidia.com、partnership、university。
   - [OpenAI and AWS expand partnership at re:Invent](https://openai.com/index/openai-aws-reinvent-2026)
   - [Expanding our partnership with GSA to bring Claude to all levels of government](https://www.anthropic.com/news/expanding-partnership-gsa)
   - [Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust](https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust)
@@ -63,7 +63,7 @@
   - [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](https://openai.com/index/violence-interventions-in-chatgpt)
   - [OpenAI and Cisco introduce Shirudo](https://openai.com/index/introducing-shirudo)
   - [CSAIL's Daskalakis wins ACM Grace Murray Hopper Award](https://www.csail.mit.edu/news/csails-daskalakis-wins-acm-grace-murray-hopper-award)
-- CV：61 条进入跟踪；高频信号：image、visual、video、github、framework、language model、benchmark、vision-language。
+- CV：63 条进入跟踪；高频信号：image、visual、video、github、framework、language model、multimodal、benchmark。
   - [Resolving Set-Valued 3D Visual Grounding in 2D with One Vision-Language Model Call](https://arxiv.org/abs/2612.02382v1)
   - [Code Any Shape: Feedforward 3D Program Generation from a Single Image](https://arxiv.org/abs/2612.11712)
   - [Points That Matter: Informative Point Selection for Training-Free Referring Segmentation](https://machinelearning.apple.com/research/informative-point-selection)
@@ -77,10 +77,10 @@
   - [Hyperbolic Embedding Layers for Language Modeling](https://arxiv.org/abs/2612.13362v1)
 - Agent Runtime / RL Infrastructure / Scheduling：34 条进入跟踪；高频信号：agent、cs.AI、nlp、cs.LG、robotics、cs.CL、framework、evaluation。
   - [Beyond Brute-Force AutoML: An AI-Driven Autonomous Method for Time-Series Model Discovery](https://arxiv.org/abs/2612.07372v1)
+  - [AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems](https://arxiv.org/abs/2612.17228v1)
   - [Consensus-Gated Lateral Prompting for Mathematical Discovery](https://arxiv.org/abs/2612.17067v1)
   - [AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent](https://arxiv.org/abs/2612.13684v1)
   - [From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail](https://arxiv.org/abs/2612.15411v1)
-  - [AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems](https://arxiv.org/abs/2612.17228v1)
 - Compression / Reliability for AI Infrastructure：33 条进入跟踪；高频信号：nlp、robotics、cs.LG、compression、cs.NI、HPC、cs.IT、framework。
   - [FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs](https://arxiv.org/abs/2612.15379v1)
   - [Quantised GBP: Information Theoretic Compression For Multi-Robot Communication](https://arxiv.org/abs/2612.17096v1)
@@ -129,7 +129,8 @@
   - [Combinatorial grammar without lexical conservation in the Voynich codex](https://arxiv.org/abs/2612.17262v1)
   - [SetCon: Setup-Conditioned IMU-Language Learning from 3D Human Motion](https://arxiv.org/abs/2611.32548)
   - [Understanding Private Evolution as Learning-Augmented Clustering](https://machinelearning.apple.com/research/private-evolution-clustering)
-- RL：4 条进入跟踪；高频信号：reinforcement learning、language model、github、visual、optimizer、image、alignment、apple.com。
+- RL：5 条进入跟踪；高频信号：reinforcement learning、language model、architecture、grpo、rl、sota、systems、technical report。
+  - [How to Train a Frontier LLM-based ASR Model](https://arxiv.org/abs/2612.15931)
   - [Visual In-Context Reinforcement Learning with General-Purpose Pretrained Regressors](https://arxiv.org/abs/2612.01153)
   - [PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090](https://arxiv.org/abs/2611.37942)
   - [A^2-R1: Aesthetics Censorship Circumvention via Reinforcement Learning](https://arxiv.org/abs/2612.14375)
@@ -151,7 +152,7 @@
 - [open-compass/opencompass](https://github.com/open-compass/opencompass)（GitHub / Open Source Projects，stars 7660）
 - [ymcui/Chinese-LLaMA-Alpaca-2](https://github.com/ymcui/Chinese-LLaMA-Alpaca-2)（GitHub / Open Source Projects，stars 7100）
 - [NVIDIA/Model-Optimizer](https://github.com/NVIDIA/Model-Optimizer)（GitHub / Open Source Projects，stars 5728）
-- [rednote-machine-learning/RedKnot](https://github.com/rednote-machine-learning/RedKnot)（GitHub / Open Source Projects，stars 3046）
+- [rednote-machine-learning/RedKnot](https://github.com/rednote-machine-learning/RedKnot)（GitHub / Open Source Projects，stars 3118）
 - [Paritok-official/paritok-4b-v1](https://github.com/Paritok-official/paritok-4b-v1)（GitHub / Open Source Projects，stars 1420）
 - [microsoft/MInference](https://github.com/microsoft/MInference)（GitHub / Open Source Projects，stars 1231）
 - [wilpel/caveman-compression](https://github.com/wilpel/caveman-compression)（GitHub / Open Source Projects，stars 1122）
