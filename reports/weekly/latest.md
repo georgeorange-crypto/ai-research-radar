@@ -1,8 +1,8 @@
 # AI Research Radar Weekly - 2026-W50
 
 - 日期范围：2026-12-07 至 2026-12-13
-- 纳入日报：6 份
-- 跟踪条目：1419；MUST_READ 17；SKIM 31；ARCHIVE 314
+- 纳入日报：7 份
+- 跟踪条目：1422；MUST_READ 17；SKIM 31；ARCHIVE 317
 
 ## 本周最重要论文 / 动态
 - [VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models](https://arxiv.org/abs/2612.13611v1)（MUST_READ，Embodied Intelligence / VLA / World Models，personal 0.93，global 0.42）
@@ -31,7 +31,7 @@
   - [Code as Pixels: Language Model Programs for Better Image Diffusion](https://arxiv.org/abs/2612.17346v1)
   - [MobileRUA: An Agent Framework for Household Mobile Manipulation](https://arxiv.org/abs/2612.14377)
   - [Whose CLIP Is It Anyway? Watermarking Contrastive Vision-Language Models via Prompt Preferences](https://arxiv.org/abs/2612.07253v1)
-- Benchmark / Dataset / Evaluation：104 条进入跟踪；高频信号：benchmark、evaluation、nlp、robotics、cs.AI、agent。
+- Benchmark / Dataset / Evaluation：105 条进入跟踪；高频信号：benchmark、evaluation、nlp、robotics、cs.AI、agent。
   - [ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training](https://arxiv.org/abs/2612.09708)
   - [RobotArena$\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring](https://arxiv.org/abs/2612.15479v1)
   - [From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking](https://arxiv.org/abs/2612.17179v1)
@@ -61,7 +61,7 @@
   - [Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images](https://arxiv.org/abs/2612.16118)
   - [CausalViT: A Native Causal Vision Encoder at Million-Token Scale](https://arxiv.org/abs/2612.11463)
   - [SAMTok-v2: A Flexible-Prompt Object Tokenizer with Dense Grounded Data at Scale](https://arxiv.org/abs/2612.14240)
-- NLP：38 条进入跟踪；高频信号：nlp、cs.CL、robotics、language model、framework、princeton。
+- NLP：40 条进入跟踪；高频信号：nlp、cs.CL、robotics、language model、framework、princeton。
   - [WüNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct Indic-Indic Translation and the Cost of Romanization](https://arxiv.org/abs/2612.13565v1)
   - [HyperLean: Learning to Extract and Compose from Multi-Corpus Lean 4 Proof Hypergraphs](https://arxiv.org/abs/2612.15368v1)
   - [SitCom: Scaling Egocentric Multi-Party Spoken Dialogue for Situated Communication Assistance](https://arxiv.org/abs/2612.11378v1)

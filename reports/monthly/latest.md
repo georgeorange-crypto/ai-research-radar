@@ -1,7 +1,7 @@
 # AI Research Radar Monthly - 2026-12
 
-- 纳入日报：11 份
-- 跟踪条目：2099；MUST_READ 27；SKIM 52；ARCHIVE 398
+- 纳入日报：12 份
+- 跟踪条目：2102；MUST_READ 27；SKIM 52；ARCHIVE 401
 - 本月高频主方向：Embodied Intelligence / VLA / World Models
 
 ## 本月最重要论文 / 动态
@@ -39,7 +39,7 @@
   - [VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models](https://arxiv.org/abs/2612.13611v1)
   - [Autonomous Archery with a Humanoid Robot](https://arxiv.org/abs/2612.06032v1)
   - [Real-Time VLAs with World Model Foresight](https://arxiv.org/abs/2612.17132v1)
-- Benchmark / Dataset / Evaluation：162 条进入跟踪；高频信号：benchmark、evaluation、nlp、robotics、language model、agent、dataset、cs.AI。
+- Benchmark / Dataset / Evaluation：163 条进入跟踪；高频信号：benchmark、evaluation、nlp、robotics、language model、agent、dataset、cs.AI。
   - [ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training](https://arxiv.org/abs/2612.09708)
   - [RobotArena$\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring](https://arxiv.org/abs/2612.15479v1)
   - [From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking](https://arxiv.org/abs/2612.17179v1)
@@ -69,7 +69,7 @@
   - [Points That Matter: Informative Point Selection for Training-Free Referring Segmentation](https://machinelearning.apple.com/research/informative-point-selection)
   - [H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection](https://arxiv.org/abs/2612.14489)
   - [Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images](https://arxiv.org/abs/2612.16118)
-- NLP：52 条进入跟踪；高频信号：nlp、cs.CL、robotics、language model、framework、systems、natural language processing、princeton。
+- NLP：54 条进入跟踪；高频信号：nlp、cs.CL、robotics、language model、framework、systems、natural language processing、princeton。
   - [WüNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct Indic-Indic Translation and the Cost of Romanization](https://arxiv.org/abs/2612.13565v1)
   - [HyperLean: Learning to Extract and Compose from Multi-Corpus Lean 4 Proof Hypergraphs](https://arxiv.org/abs/2612.15368v1)
   - [SitCom: Scaling Egocentric Multi-Party Spoken Dialogue for Situated Communication Assistance](https://arxiv.org/abs/2612.11378v1)
