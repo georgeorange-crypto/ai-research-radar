@@ -1,8 +1,8 @@
 # AI Research Radar Weekly - 2026-W51
 
 - 日期范围：2026-12-14 至 2026-12-20
-- 纳入日报：5 份
-- 跟踪条目：1178；MUST_READ 7；SKIM 30；ARCHIVE 319
+- 纳入日报：6 份
+- 跟踪条目：1179；MUST_READ 7；SKIM 30；ARCHIVE 320
 
 ## 本周最重要论文 / 动态
 - [Theta: A Foundation Model of Neural Networks](https://arxiv.org/abs/2612.25075v1)（MUST_READ，Embodied Intelligence / VLA / World Models，personal 0.87，global 0.54）
@@ -25,7 +25,7 @@
   - [Juno: a Volumetric Foundation Model for Breast MRI](https://arxiv.org/abs/2612.29117v1)
   - [BAIR at NeurIPS 2026](https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/)
   - [ReAdam: Reformulating Adam for Low-bit Quantization](https://arxiv.org/abs/2612.29311v1)
-- AI Systems / HPC / Distributed Training & Inference：328 条进入跟踪；高频信号：HPC、data path、systems、cs.LG、cs.DC、nlp。
+- AI Systems / HPC / Distributed Training & Inference：329 条进入跟踪；高频信号：HPC、data path、systems、cs.LG、cs.DC、nlp。
   - [R3Trace: Inspectable Long-Context Reasoning with Evidence Attribution](https://arxiv.org/abs/2612.18709v1)
   - [OpenAssembler: Customized Machine Learning Compilation and Whole-Model Execution](https://arxiv.org/abs/2612.18701v1)
   - [Estimating LLM Serving Latency Near and Beyond the Training Data](https://arxiv.org/abs/2612.25078v1)
@@ -55,7 +55,7 @@
   - [Internal Safety Collapse in Frontier Large Language Models](https://arxiv.org/abs/2603.23509)
   - [CSAIL's Daskalakis wins ACM Grace Murray Hopper Award](https://www.csail.mit.edu/news/csails-daskalakis-wins-acm-grace-murray-hopper-award)
   - [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](https://openai.com/index/violence-interventions-in-chatgpt)
-- CV：45 条进入跟踪；高频信号：image、video、visual、language model、diffusion、multimodal。
+- CV：45 条进入跟踪；高频信号：image、video、language model、visual、diffusion、multimodal。
   - [Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization](https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/)
   - [HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds](https://arxiv.org/abs/2612.22396)
   - [Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation](https://arxiv.org/abs/2612.26075)

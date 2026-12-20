@@ -1,7 +1,7 @@
 # AI Research Radar Monthly - 2026-12
 
-- 纳入日报：17 份
-- 跟踪条目：2986；MUST_READ 34；SKIM 79；ARCHIVE 518
+- 纳入日报：18 份
+- 跟踪条目：2987；MUST_READ 34；SKIM 79；ARCHIVE 519
 - 本月高频主方向：Agent / Reasoning / Inference-time Scaling / Planning
 
 ## 本月最重要论文 / 动态
@@ -33,7 +33,7 @@
   - [VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models](https://arxiv.org/abs/2612.13611v1)
   - [Autonomous Archery with a Humanoid Robot](https://arxiv.org/abs/2612.06032v1)
   - [Real-Time VLAs with World Model Foresight](https://arxiv.org/abs/2612.17132v1)
-- AI Systems / HPC / Distributed Training & Inference：951 条进入跟踪；高频信号：HPC、data path、systems、cs.LG、cs.DC、nlp、robotics、framework。
+- AI Systems / HPC / Distributed Training & Inference：952 条进入跟踪；高频信号：HPC、data path、systems、cs.LG、cs.DC、nlp、robotics、framework。
   - [R3Trace: Inspectable Long-Context Reasoning with Evidence Attribution](https://arxiv.org/abs/2612.18709v1)
   - [DualSize: GPU-Batched Primal-Dual Gate Sizing and Buffering Across All Eight Public ISPD 2026 Benchmarks](https://arxiv.org/abs/2612.10129v1)
   - [OpenAssembler: Customized Machine Learning Compilation and Whole-Model Execution](https://arxiv.org/abs/2612.18701v1)
