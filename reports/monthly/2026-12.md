@@ -1,7 +1,7 @@
 # AI Research Radar Monthly - 2026-12
 
-- 纳入日报：18 份
-- 跟踪条目：2987；MUST_READ 34；SKIM 79；ARCHIVE 519
+- 纳入日报：19 份
+- 跟踪条目：2987；MUST_READ 34；SKIM 80；ARCHIVE 519
 - 本月高频主方向：Agent / Reasoning / Inference-time Scaling / Planning
 
 ## 本月最重要论文 / 动态
