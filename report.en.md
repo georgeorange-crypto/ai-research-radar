@@ -1,11 +1,11 @@
-# AI Research Radar - 2026-12-21
+# AI Research Radar - 2026-12-22
 
 - Profile: George Research Profile v2
 - Summary mode: single
 - Provider: deepseek
 - Model: deepseek-v4-flash
 
-- LLM summary calls: 7
+- LLM summary calls: 5
 - Estimated cost: RMB 0.0 / 1.0
 - Last LLM error: provider=deepseek; model=deepseek-v4-flash; base_url=https://api.deepseek.com; HTTP status=n/a; error=Could not parse JSON response:
 - provider_disabled: kimi
@@ -15,12 +15,12 @@
 
 ## 0. Daily Overview
 
-- Most important direction: Embodied Intelligence / VLA / World Models
-- Must Read count: 1 (BAIR at NeurIPS 2026)
-- Skim count: 8 (Teaching LLMs to Update Beliefs for Efficient Long-Horizon Interaction; Juno: a Volumetric Foundation Model for Breast MRI; BAIR at CDC 2026; Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety; EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis)
-- Watch count: 12 (BAIR at CoRL 2026; Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction; ReAdam: Reformulating Adam for Low-bit Quantization; How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference; ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Generation)
-- Keywords: agent, framework, agentic, benchmark, AI systems, ai systems, alignment, attention
-- Judgement: 今日主线: 推理时扩展正在从顺序 CoT 转向自适应并行推理与可选择的搜索路径; 同时 Agent memory 的重点从“存更多”转向判断记忆何时失效, 何时需要被新证据覆盖.
+- Most important direction: Compression / Reliability for AI Infrastructure
+- Must Read count: 3 (RAPID: Extreme KV Cache Compression At Near-Full Quality from the Context Alone; MiroHOI: From Multi-View Human-Object Interaction to Cross-Embodiment Robot Learning; Modeling Temporal and Semantic Contradictions in Bangla YouTube Clickbait)
+- Skim count: 8 (Hardening Neural Networks for Space; Learning Continually from Inference Compute; LiveAct: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework; BAIR at CDC 2026; GEAR: Co-evolving Grounded VLM Agents with Environment-Aligned Rubrics)
+- Watch count: 12 (BAIR at NeurIPS 2026; BAIR at CoRL 2026; Many Steps, One Pass: Latent Trajectory Simulation for Efficient LiDAR Scene Completion; Runtime Intervention for Reliable Coding Agents; ShiftBack: Coordinated Spatial and Visual Correction for Imitation-Learned Robot Manipulation)
+- Keywords: nlp, benchmark, attention, cs.AI, robotics, detection, berkeley.edu, environment
+- Judgement: 今日主线: 模型压缩的关注点从单纯变小转向保留推理结构, 排序一致性和部署可用性; 同时 长上下文方向正在把上下文压缩, KV cache 复用和 agent 状态管理合并考虑.
 
 ## 1. Core Research Tracks
 
@@ -30,12 +30,26 @@
 - 无。
 
 #### Skim
-- 无。
+##### 1. [Hardening Neural Networks for Space](https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/)
+- Reading tier: SKIM
+- Source: BAIR Blog (primary; role=机构权威来源)
+- Published: 2026-12-21T21:30:00+00:00
+- Primary track: AI Systems / HPC / Distributed Training & Inference
+- Secondary tags: CV, GPU-Centric I/O / Networking / Storage, Compression / Reliability for AI Infrastructure, 其他亮点
+- Grounding level: full text
+- Scores: personal=0.85, global=0.53, credibility=1.00, evidence=0.95, hype_risk=0.00, feedback=0.00
+- Project relevance: skyfs=0.00, schedagent=0.00, verl_infrastructure=0.00, embodied_intelligence=0.00
+- What it is: Hardening Neural Networks for Space 是一篇围绕 AI Systems / HPC / Distributed Training & Inference 的研究或技术文章; 当前本地摘要依据全文抓取内容和关键词进行归纳, 核心线索包括: alignment, berkeley.edu, cluster, detection.
+- Problem: 它关注 AI Systems / HPC / Distributed Training & Inference 中尚未被充分解决的建模, 推理, 系统或评测问题; 具体问题需要结合原文上下文进一步确认.
+- Method/contribution: 它的贡献需要按正文脉络理解: 先界定问题, 再给出方法, 系统设计, 实验观察或研究范式, 而不是只用关键词归类.
+- Why important to George: 该来源具备全文依据, 适合用作当天判断 AI Systems / HPC / Distributed Training & Inference 方向变化的实质材料; personal=0.85, relevance=0.95.
+- Suggested action: skim
+- Matched keywords: alignment, berkeley.edu, cluster, detection, fault tolerance, gpu, image, inference
 
 #### Watch
-- [ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Generation](https://arxiv.org/abs/2612.29305v1) （关注；AI 系统 / HPC / 分布式训练与推理；个人相关度=0.83；全局热度=0.37；炒作风险=0.00）
-- [Not All Dot Products Are Equal: The Hidden MMA Arithmetic Design Space Drives Cross-Architecture LLM Inference Gaps](https://arxiv.org/abs/2612.26952v1) （关注；AI 系统 / HPC / 分布式训练与推理；个人相关度=0.81；全局热度=0.46；炒作风险=0.00）
-- [Teaching AI to create visuals with more common sense](https://www.csail.mit.edu/news/teaching-ai-create-visuals-more-common-sense) （关注；AI 系统 / HPC / 分布式训练与推理；个人相关度=0.81；全局热度=0.36；炒作风险=0.00）
+- [Rosace: Serving Many Few-Step Diffusion Models for Image Generation and Editing](https://arxiv.org/abs/2612.32299v1) （关注；AI 系统 / HPC / 分布式训练与推理；个人相关度=0.82；全局热度=0.39；炒作风险=0.00）
+- [MoE-Suika: Reusing Quantized Draft Weights for Lossless MoE Expert Offloading](https://arxiv.org/abs/2612.32217v1) （关注；AI 系统 / HPC / 分布式训练与推理；个人相关度=0.82；全局热度=0.48；炒作风险=0.00）
+- [ElasticSched: SLO-Aware Spatio-Temporal Scheduling for Concurrent Edge GPU Inference](https://arxiv.org/abs/2612.32288v1) （关注；AI 系统 / HPC / 分布式训练与推理；个人相关度=0.81；全局热度=0.51；炒作风险=0.00）
 
 ### 1.2 GPU-Centric I/O / Networking / Storage
 
@@ -46,22 +60,36 @@
 - 无。
 
 #### Watch
-- [Building Agentic Inference Platforms: The Case for Storage](https://arxiv.org/abs/2612.29155v1) （关注；GPU 中心 I/O / 网络 / 存储；个人相关度=0.82；全局热度=0.36；炒作风险=0.00）
-- [DIC: Decoupling GPU-Initiated Communication from RNIC Control Interfaces](https://arxiv.org/abs/2612.28874v1) （关注；GPU 中心 I/O / 网络 / 存储；个人相关度=0.81；全局热度=0.35；炒作风险=0.00）
-- [WalawAya: A Resource-Constrained End-to-End ASR Framework for On-Device Detection of Quranic Recitation and Tajweed Errors](https://arxiv.org/abs/2612.29162v1) （关注；GPU 中心 I/O / 网络 / 存储；个人相关度=0.79；全局热度=0.35；炒作风险=0.00）
+- [NEAT: A Decentralized High-Performance Cross-Chain Bridge](https://arxiv.org/abs/2612.32360v1) （关注；GPU 中心 I/O / 网络 / 存储；个人相关度=0.76；全局热度=0.38；炒作风险=0.00）
+- [PRIDE: Policy-Driven Replication in a Decentralized Environment](https://arxiv.org/abs/2612.31768v1) （关注；GPU 中心 I/O / 网络 / 存储；个人相关度=0.76；全局热度=0.38；炒作风险=0.00）
+- [Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging](https://arxiv.org/abs/2612.30467) （关注；GPU 中心 I/O / 网络 / 存储；个人相关度=0.76；全局热度=0.45；炒作风险=0.00）
 
 ### 1.3 Compression / Reliability for AI Infrastructure
 
 #### Must Read
-- 无。
+##### 1. [RAPID: Extreme KV Cache Compression At Near-Full Quality from the Context Alone](https://arxiv.org/abs/2612.32443v1)
+- Reading tier: MUST_READ
+- Source: arXiv AI/ML/NLP/Vision/Robotics (primary; role=paper_source)
+- Published: 2026-12-19T17:45:26+00:00
+- Primary track: Compression / Reliability for AI Infrastructure
+- Secondary tags: Embodied Intelligence / VLA / World Models, Agent Runtime / RL Infrastructure / Scheduling, AI Systems / HPC / Distributed Training & Inference, 上下文压缩 / 长上下文 / 记忆
+- Grounding level: abstract only
+- Scores: personal=0.86, global=0.48, credibility=1.00, evidence=1.00, hype_risk=0.00, feedback=0.00
+- Project relevance: skyfs=0.00, schedagent=0.00, verl_infrastructure=0.00, embodied_intelligence=0.00
+- What it is: RAPID: Extreme KV Cache Compression At Near-Full Quality from the Context Alone: 研究论文, 方向为“Compression / Reliability for AI Infrastructure”; 主要线索: KV cache, KV cache compression, attention, compression.
+- Problem: 它关注“Compression / Reliability for AI Infrastructure”里的 KV cache, KV cache compression, attention, compression 等问题.
+- Method/contribution: 摘要可确认它提出或引入了 KV cache, KV cache compression, attention, compression; 具体训练设置, 指标和消融细节需读原文确认.
+- Why important to George: Reading tier: MUST_READ editorial_priority: 0.80 schedule deep read today. personal: 0.86, relevance: 1.00.
+- Suggested action: read_pdf
+- Matched keywords: KV cache, KV cache compression, attention, compression, cs.AI, cs.LG, distillation, kv cache
 
 #### Skim
 - 无。
 
 #### Watch
-- [Self-Sparsifying Representations in Joint-Embedding Predictive Architectures](https://arxiv.org/abs/2612.29447v1) （关注；AI 基础设施压缩 / 可靠性；个人相关度=0.82；全局热度=0.36；炒作风险=0.00）
-- [Contention-Aware On-Device LLM Inference with Quality-Predicted KV Cache Compression](https://arxiv.org/abs/2612.27983v1) （关注；AI 基础设施压缩 / 可靠性；个人相关度=0.76；全局热度=0.35；炒作风险=0.00）
-- [Beyond Static Fidelity: Append-Observational Distortion for KV Cache Compression](https://arxiv.org/abs/2612.27765v1) （关注；AI 基础设施压缩 / 可靠性；个人相关度=0.76；全局热度=0.35；炒作风险=0.00）
+- [Do Compress, Feel Uncompressed: Aggressive Communication Compression via Double Momentum](https://arxiv.org/abs/2612.32490v1) （关注；AI 基础设施压缩 / 可靠性；个人相关度=0.84；全局热度=0.47；炒作风险=0.00）
+- [From Causal Fragility to Causal Resilience: Enhancing Jailbreak Transferability](https://arxiv.org/abs/2612.32216v1) （关注；AI 基础设施压缩 / 可靠性；个人相关度=0.80；全局热度=0.37；炒作风险=0.00）
+- [Designing Rate-Compatible Code Families with Reinforcement Learning](https://arxiv.org/abs/2612.32255v1) （关注；AI 基础设施压缩 / 可靠性；个人相关度=0.77；全局热度=0.38；炒作风险=0.00）
 
 ### 1.4 Agent Runtime / RL Infrastructure / Scheduling
 
@@ -72,50 +100,36 @@
 - 无。
 
 #### Watch
-- [Learning to Bargain Through an Allocation-Sensitive Value Bridge](https://arxiv.org/abs/2612.29219v1) （关注；Agent 运行时 / RL 基础设施 / 调度；个人相关度=0.80；全局热度=0.35；炒作风险=0.00）
-- [Concise by Design: Right-Sizing Agent Communication Networks](https://arxiv.org/abs/2612.28309v1) （关注；Agent 运行时 / RL 基础设施 / 调度；个人相关度=0.76；全局热度=0.34；炒作风险=0.00）
-- [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) （关注；Agent 运行时 / RL 基础设施 / 调度；个人相关度=0.55；全局热度=0.48；炒作风险=0.00）
+- [Runtime Intervention for Reliable Coding Agents](https://arxiv.org/abs/2612.32257v1) （关注；Agent 运行时 / RL 基础设施 / 调度；个人相关度=0.85；全局热度=0.40；炒作风险=0.00）
+- [PATH-GRPO: Placement-Aware Teacher Hinting for Data-Scarce Multi-Turn Agents](https://arxiv.org/abs/2612.32529v1) （关注；Agent 运行时 / RL 基础设施 / 调度；个人相关度=0.83；全局热度=0.40；炒作风险=0.00）
+- [What In-Context Reinforcement Learners Infer About Unseen Tasks](https://arxiv.org/abs/2612.32402v1) （关注；Agent 运行时 / RL 基础设施 / 调度；个人相关度=0.82；全局热度=0.40；炒作风险=0.00）
 
 ### 1.5 Embodied Intelligence / VLA / World Models
 
 #### Must Read
-##### 1. [BAIR at NeurIPS 2026](https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/)
+##### 1. [MiroHOI: From Multi-View Human-Object Interaction to Cross-Embodiment Robot Learning](https://arxiv.org/abs/2612.32280v1)
 - Reading tier: MUST_READ
-- Source: BAIR Blog (primary; role=机构权威来源)
-- Published: 2026-12-04T09:00:00+00:00
+- Source: arXiv AI/ML/NLP/Vision/Robotics (primary; role=paper_source)
+- Published: 2026-12-19T15:23:18+00:00
 - Primary track: Embodied Intelligence / VLA / World Models
-- Secondary tags: Agent / 推理 / 推理时扩展 / 规划, AI Systems / HPC / Distributed Training & Inference, 上下文压缩 / 长上下文 / 记忆, CV
-- Grounding level: full text
-- Scores: personal=0.99, global=0.45, credibility=1.00, evidence=0.95, hype_risk=0.00, feedback=0.00
-- Project relevance: skyfs=0.00, schedagent=0.00, verl_infrastructure=0.00, embodied_intelligence=1.00
-- What it is: BAIR at NeurIPS 2026 是一篇围绕 Embodied Intelligence / VLA / World Models 的研究或技术文章; 当前本地摘要依据全文抓取内容和关键词进行归纳, 核心线索包括: AI systems, RAG, VLA, agent.
-- Problem: 它关注 Embodied Intelligence / VLA / World Models 中尚未被充分解决的建模, 推理, 系统或评测问题; 具体问题需要结合原文上下文进一步确认.
-- Method/contribution: 它的贡献需要按正文脉络理解: 先界定问题, 再给出方法, 系统设计, 实验观察或研究范式, 而不是只用关键词归类.
-- Why important to George: 该来源具备全文依据, 适合用作当天判断 Embodied Intelligence / VLA / World Models 方向变化的实质材料; personal=0.99, relevance=1.00.
+- Secondary tags: CV, 其他亮点, NLP
+- Grounding level: abstract only
+- Scores: personal=0.91, global=0.38, credibility=1.00, evidence=1.00, hype_risk=0.00, feedback=0.00
+- Project relevance: skyfs=0.00, schedagent=0.00, verl_infrastructure=0.00, embodied_intelligence=0.88
+- What it is: MiroHOI: From Multi-View Human-Object Interaction to Cross-Embodiment Robot Learning: 研究论文, 方向为“Embodied Intelligence / VLA / World Models”; 主要线索: VLA, cross-embodiment, cs.CV, cs.RO.
+- Problem: 它关注“Embodied Intelligence / VLA / World Models”里的 VLA, cross-embodiment, cs.CV, cs.RO 等问题.
+- Method/contribution: 摘要可确认它提出或引入了 VLA, cross-embodiment, cs.CV, cs.RO; 具体训练设置, 指标和消融细节需读原文确认.
+- Why important to George: Reading tier: MUST_READ editorial_priority: 0.80 schedule deep read today. personal: 0.91, relevance: 1.00.
 - Suggested action: read_pdf
-- Matched keywords: AI systems, RAG, VLA, agent, agent benchmark, agentic, ai systems, alignment
+- Matched keywords: VLA, cross-embodiment, cs.CV, cs.RO, embodied intelligence, nlp, robot, robot learning
 
 #### Skim
-##### 1. [Juno: a Volumetric Foundation Model for Breast MRI](https://arxiv.org/abs/2612.29117v1)
-- Reading tier: SKIM
-- Source: arXiv AI/ML/NLP/Vision/Robotics (primary; role=paper_source)
-- Published: 2026-12-17T16:48:03+00:00
-- Primary track: Embodied Intelligence / VLA / World Models
-- Secondary tags: Agent Runtime / RL Infrastructure / Scheduling, CV, Benchmark / 数据集 / 评测, NLP
-- Grounding level: abstract only
-- Scores: personal=0.85, global=0.47, credibility=1.00, evidence=1.00, hype_risk=0.00, feedback=0.00
-- Project relevance: skyfs=0.00, schedagent=0.00, verl_infrastructure=0.00, embodied_intelligence=0.00
-- What it is: Juno: a Volumetric Foundation Model for Breast MRI: 研究论文, 方向为“Embodied Intelligence / VLA / World Models”; 主要线索: cs.AI, cs.CV, detection, image.
-- Problem: 它关注“Embodied Intelligence / VLA / World Models”里的 cs.AI, cs.CV, detection, image 等问题.
-- Method/contribution: 摘要可确认它提出或引入了 cs.AI, cs.CV, detection, image; 具体训练设置, 指标和消融细节需读原文确认.
-- Why important to George: Reading tier: SKIM editorial_priority: 0.76 今天快速扫读. personal: 0.85, relevance: 0.96.
-- Suggested action: skim
-- Matched keywords: benchmark, cs.AI, cs.CV, detection, image, nlp, robotics, segmentation
+- 无。
 
 #### Watch
+- [BAIR at NeurIPS 2026](https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/) （关注；具身智能 / VLA / 世界模型；个人相关度=0.99；全局热度=0.45；炒作风险=0.00）
 - [BAIR at CoRL 2026](https://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/) （关注；具身智能 / VLA / 世界模型；个人相关度=0.97；全局热度=0.41；炒作风险=0.00）
-- [Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction](https://arxiv.org/abs/2612.28983) （关注；具身智能 / VLA / 世界模型；个人相关度=0.84；全局热度=0.48；炒作风险=0.00）
-- [ReAdam: Reformulating Adam for Low-bit Quantization](https://arxiv.org/abs/2612.29311v1) （关注；具身智能 / VLA / 世界模型；个人相关度=0.84；全局热度=0.45；炒作风险=0.00）
+- [Many Steps, One Pass: Latent Trajectory Simulation for Efficient LiDAR Scene Completion](https://arxiv.org/abs/2612.32394v1) （关注；具身智能 / VLA / 世界模型；个人相关度=0.86；全局热度=0.42；炒作风险=0.00）
 
 ## 2. Supporting AI Foundations
 
@@ -123,30 +137,31 @@
 - 无。
 
 ### Generic Agents / Reasoning
-- [WoodCrafter: Functional Design of Wooden Assemblies through Joinery and Physical Reasoning](https://arxiv.org/abs/2612.09051) （关注；Agent / 推理 / 推理时扩展 / 规划；个人相关度=0.77；全局热度=0.41；炒作风险=0.00）
-- [Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis](https://arxiv.org/abs/2612.28290) （关注；Agent / 推理 / 推理时扩展 / 规划；个人相关度=0.74；全局热度=0.48；炒作风险=0.00）
-- [Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility](https://arxiv.org/abs/2612.29395v1) （关注；Agent / 推理 / 推理时扩展 / 规划；个人相关度=0.72；全局热度=0.35；炒作风险=0.00）
+- [Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets](https://arxiv.org/abs/2612.29781) （关注；Agent / 推理 / 推理时扩展 / 规划；个人相关度=0.81；全局热度=0.47；炒作风险=0.00）
+- [Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness](https://arxiv.org/abs/2612.30218) （关注；Agent / 推理 / 推理时扩展 / 规划；个人相关度=0.81；全局热度=0.47；炒作风险=0.00）
+- [Semantic dynamics of LLM agent populations as an early warning of hidden cooperation](https://arxiv.org/abs/2612.32309v1) （关注；Agent / 推理 / 推理时扩展 / 规划；个人相关度=0.80；全局热度=0.50；炒作风险=0.00）
 
 ### Reinforcement Learning
 - [Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators](https://bair.berkeley.edu/blog/2026/12/13/fdfo/) （关注；RL；个人相关度=0.81；全局热度=0.45；炒作风险=0.00）
+- [RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking](https://arxiv.org/abs/2612.29448) （归档；RL；个人相关度=0.66；全局热度=0.46；炒作风险=0.00）
 
 ### Model Architecture
-- [ULoC: A Sparse Foundation Model for the Unified Ladder of Causation](https://arxiv.org/abs/2612.27545) （归档；模型架构；个人相关度=0.52；全局热度=0.45；炒作风险=0.00）
 - [Supercharging transformer residual connections](https://research.google/blog/supercharging-transformer-residual-connections/) （归档；模型架构；个人相关度=0.44；全局热度=0.40；炒作风险=0.00）
+- [NVIDIA Releases New AI Models and Developer Tools to Advance Autonomous Vehicle Ecosystem](https://blogs.nvidia.com/blog/autonomous-vehicle-ecosystem-ai-models-developer-tools/) （归档；模型架构；个人相关度=0.44；全局热度=0.36；炒作风险=0.00）
 
 ### Multimodal / VLM / CV
-- [Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization](https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/) （关注；CV；个人相关度=0.76；全局热度=0.48；炒作风险=0.00）
-- [Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams](https://arxiv.org/abs/2612.12697) （归档；CV；个人相关度=0.61；全局热度=0.43；炒作风险=0.00）
+- [Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization](https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/) （关注；CV；个人相关度=0.74；全局热度=0.43；炒作风险=0.00）
+- [GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors](https://arxiv.org/abs/2612.22925) （归档；CV；个人相关度=0.63；全局热度=0.42；炒作风险=0.00）
 
 ### NLP
-- [How Often Should ASR Systems Refresh Their Vocabulary? Evidence from Emerging Names and Repeated Rare Words](https://arxiv.org/abs/2612.29323v1) （归档；NLP；个人相关度=0.56；全局热度=0.42；炒作风险=0.00）
-- [Scaling Laws for Speech-Only Language Models](https://machinelearning.apple.com/research/scaling-laws-speech-models) （归档；NLP；个人相关度=0.49；全局热度=0.37；炒作风险=0.00）
+- [An Optimized Tokenization Method for Turkish Based on Frequency and Morphological Rules](https://arxiv.org/abs/2612.32311v1) （关注；NLP；个人相关度=0.71；全局热度=0.39；炒作风险=0.00）
+- [MANTA: Information-Adaptive Context Compression via Matryoshka Tokens and Tolerance-Conditioned Allocation](https://arxiv.org/abs/2612.32455v1) （关注；NLP；个人相关度=0.63；全局热度=0.39；炒作风险=0.00）
 
 ### Open-World / Continual Learning
-- [On Post-Hoc Dimensionality Reduction of Text Embeddings](https://arxiv.org/abs/2612.29450v1) （关注；新类学习 / 开放世界学习；个人相关度=0.64；全局热度=0.34；炒作风险=0.00）
+- 无。
 
 ### Model Distillation
-- 无。
+- [jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities](https://arxiv.org/abs/2612.31221) （关注；模型蒸馏 / 模型压缩；个人相关度=0.76；全局热度=0.46；炒作风险=0.00）
 
 ## 3. Cross-Track Connections
 
@@ -161,25 +176,16 @@
 ## 4. Benchmark / Dataset / Evaluation
 
 ### Core Benchmarks for My Research
-##### 1. [Ageval: Composable and Durable Framework for Evaluating Long-Running Agents](https://arxiv.org/abs/2612.28044)
+##### 1. [Evaluating the Resilience of Quantized DNN Models under Microscaling Data Formats](https://arxiv.org/abs/2612.32523v1)
 - 阅读层级：关注
-- Source: Hugging Face Daily Papers
+- Source: arXiv AI/ML/NLP/Vision/Robotics
 - 证据来源：仅摘要
-- benchmark 评估什么能力：评估 agent 规划、执行或环境交互能力。
+- benchmark 评估什么能力：评估摘要中描述的任务能力；具体指标需打开原文确认。
 - 适合用于什么研究：适合用于 agent evaluation / memory / long-horizon planning 相关实验。
 - 可否作为实验基准：可以优先评估是否作为实验基准。
 - 建议行动：use_as_eval
 
-##### 2. [DECIDE Benchmark: Decision Evaluation in Calls](https://arxiv.org/abs/2612.28106)
-- 阅读层级：关注
-- Source: Hugging Face Daily Papers
-- 证据来源：仅摘要
-- benchmark 评估什么能力：评估 agent 规划、执行或环境交互能力。
-- 适合用于什么研究：适合用于 agent evaluation / memory / long-horizon planning 相关实验。
-- 可否作为实验基准：可以优先评估是否作为实验基准。
-- 建议行动：use_as_eval
-
-##### 3. [Tail2Drive: A Collaborative Benchmark for Long-Tail Driving](https://arxiv.org/abs/2612.29206v1)
+##### 2. [EgoChem: Egocentric Video Dataset and Benchmark for Real-World Chemical Experiment Understanding](https://arxiv.org/abs/2612.32243v1)
 - 阅读层级：关注
 - Source: arXiv AI/ML/NLP/Vision/Robotics
 - 证据来源：仅摘要
@@ -188,7 +194,16 @@
 - 可否作为实验基准：可以优先评估是否作为实验基准。
 - 建议行动：use_as_eval
 
-##### 4. [Performance Evaluation of VibeCodeHPC with a Supervisor LLM](https://arxiv.org/abs/2612.26647v1)
+##### 3. [CAESR-Bench: Benchmarking Coding Agents for Executable Scene Replication](https://arxiv.org/abs/2612.19738)
+- 阅读层级：关注
+- Source: Hugging Face Daily Papers
+- 证据来源：仅摘要
+- benchmark 评估什么能力：评估 agent 规划、执行或环境交互能力。
+- 适合用于什么研究：适合用于 agent evaluation / memory / long-horizon planning 相关实验。
+- 可否作为实验基准：可以优先评估是否作为实验基准。
+- 建议行动：use_as_eval
+
+##### 4. [Spatial Heterogeneity That Matters: An Application-Oriented Benchmark for Mobile Traffic Modeling](https://arxiv.org/abs/2612.31914v1)
 - 阅读层级：关注
 - Source: arXiv Systems/HPC/GPU Data Path
 - 证据来源：仅摘要
@@ -197,9 +212,9 @@
 - 可否作为实验基准：可以优先评估是否作为实验基准。
 - 建议行动：use_as_eval
 
-##### 5. [Benchmarking Embodied Fluid Intelligence](https://arxiv.org/abs/2612.29393v1)
+##### 5. [Enrichment of the HEPscore Benchmark by Energy Consumption Assessment](https://arxiv.org/abs/2612.30449v1)
 - 阅读层级：关注
-- Source: arXiv AI/ML/NLP/Vision/Robotics
+- Source: arXiv Systems/HPC/GPU Data Path
 - 证据来源：仅摘要
 - benchmark 评估什么能力：评估 agent 规划、执行或环境交互能力。
 - 适合用于什么研究：适合用于 agent evaluation / memory / long-horizon planning 相关实验。
@@ -207,7 +222,7 @@
 - 建议行动：use_as_eval
 
 ### Interesting Benchmarks
-##### 1. [MisLocus: A single-cell imaging benchmark for protein mislocalization](https://arxiv.org/abs/2612.29218v1)
+##### 1. [A Concept-Based Interpretability Benchmark for Pathology Foundation Models](https://arxiv.org/abs/2612.32435v1)
 - 阅读层级：关注
 - Source: arXiv AI/ML/NLP/Vision/Robotics
 - 证据来源：仅摘要
@@ -216,7 +231,16 @@
 - 可否作为实验基准：暂不作为核心基准，先保存评测协议和指标设计。
 - 建议行动：skim
 
-##### 2. [Scheduler-Aware Evaluation of Job Duration Prediction in HPC Scheduling](https://arxiv.org/abs/2612.27045v1)
+##### 2. [IndicSwipe-v2: A High-Performance, On-Device Gesture Typing Mobile Keyboard for 22 Indian Languages](https://arxiv.org/abs/2612.32308v1)
+- 阅读层级：关注
+- Source: arXiv AI/ML/NLP/Vision/Robotics
+- 证据来源：仅摘要
+- benchmark 评估什么能力：评估摘要中描述的任务能力；具体指标需打开原文确认。
+- 适合用于什么研究：适合用于评测协议、指标设计或负样本构造参考；是否纳入实验需看任务贴合度。
+- 可否作为实验基准：暂不作为核心基准，先保存评测协议和指标设计。
+- 建议行动：skim
+
+##### 3. [Starlink in a Box: A Statistical Evaluation Framework for Testing Congestion Control](https://arxiv.org/abs/2612.30437v1)
 - 阅读层级：关注
 - Source: arXiv Systems/HPC/GPU Data Path
 - 证据来源：仅摘要
@@ -225,25 +249,16 @@
 - 可否作为实验基准：暂不作为核心基准，先保存评测协议和指标设计。
 - 建议行动：skim
 
-##### 3. [HierGeo: Place-Aware Image-Text Retrieval for Earth Observation](https://arxiv.org/abs/2612.29418v1)
+##### 4. [Can MLLMs Read What Humans Can? Benchmarking Human-Aligned Chinese Text Recovery in AI-Generated Visual Content](https://arxiv.org/abs/2612.32301v1)
 - 阅读层级：关注
 - Source: arXiv AI/ML/NLP/Vision/Robotics
 - 证据来源：仅摘要
 - benchmark 评估什么能力：评估摘要中描述的任务能力；具体指标需打开原文确认。
-- 适合用于什么研究：适合用于评测协议、指标设计或负样本构造参考；是否纳入实验需看任务贴合度。
+- 适合用于什么研究：适合用于多模态泛化或跨域评测设计参考。
 - 可否作为实验基准：暂不作为核心基准，先保存评测协议和指标设计。
 - 建议行动：skim
 
-##### 4. [MirageBench: When Does Lagged Causal Discovery Survive Latent Confounding?](https://arxiv.org/abs/2612.29138v1)
-- 阅读层级：关注
-- Source: arXiv AI/ML/NLP/Vision/Robotics
-- 证据来源：仅摘要
-- benchmark 评估什么能力：评估摘要中描述的任务能力；具体指标需打开原文确认。
-- 适合用于什么研究：适合用于评测协议、指标设计或负样本构造参考；是否纳入实验需看任务贴合度。
-- 可否作为实验基准：暂不作为核心基准，先保存评测协议和指标设计。
-- 建议行动：skim
-
-##### 5. [Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation](https://arxiv.org/abs/2612.29327v1)
+##### 5. [Aligning Parallel Literary Texts: Construction and Evaluation of a Marathi--English Corpus](https://arxiv.org/abs/2612.32498v1)
 - 阅读层级：归档
 - Source: arXiv AI/ML/NLP/Vision/Robotics
 - 证据来源：仅摘要
@@ -253,7 +268,7 @@
 - 建议行动：skim
 
 ### Other Benchmarks
-- 其余 8 个只进入附录标题列表：reports/appendix/2026-12-21-benchmarks.md
+- 其余 8 个只进入附录标题列表：reports/appendix/2026-12-22-benchmarks.md
 
 ## 5. GitHub / Open Source Projects
 
@@ -261,7 +276,7 @@
 ##### 1. [langgenius/dify](https://github.com/langgenius/dify)
 - Reading tier: clone_and_run
 - Source: GitHub AI Research Projects (aggregator; role=code_actionability)
-- Published: 2026-12-21T01:29:40+00:00
+- Published: 2026-12-22T03:25:36+00:00
 - Primary track: GitHub / 开源项目推荐
 - Secondary tags: Agent / 推理 / 推理时扩展 / 规划, 上下文压缩 / 长上下文 / 记忆, Agent Runtime / RL Infrastructure / Scheduling, 工具库
 - Grounding level: repo README
@@ -274,7 +289,23 @@
 - Suggested action: clone_and_run
 - Matched keywords: RAG, agent, agentic, framework, github, github.com, open-source, workflow
 
-##### 2. [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents)
+##### 2. [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)
+- Reading tier: clone_and_run
+- Source: GitHub AI Research Projects (aggregator; role=code_actionability)
+- Published: 2026-12-22T03:03:37+00:00
+- Primary track: GitHub / 开源项目推荐
+- Secondary tags: 上下文压缩 / 长上下文 / 记忆, Benchmark / 数据集 / 评测, Agent Runtime / RL Infrastructure / Scheduling, 其他亮点, 工具库
+- Grounding level: repo README
+- Scores: personal=0.67, global=0.62, credibility=0.89, evidence=0.69, hype_risk=0.00, feedback=0.00
+- Project relevance: skyfs=0.00, schedagent=0.00, verl_infrastructure=0.00, embodied_intelligence=0.00
+- What it is: Shubhamsaboo/awesome-llm-apps: 开源项目, 方向为“GitHub / 开源项目推荐”; 主要线索: RAG, agent, eval, github.
+- Problem: 它关注“GitHub / 开源项目推荐”里的 RAG, agent, eval, github 等问题.
+- Method/contribution: 这是代码仓库条目; 优先检查 README, 示例, 许可证和是否有可复现实验入口.
+- Why important to George: Reading tier: 克隆运行 editorial_priority: 0.28 按 GitHub 项目动作处理. personal: 0.67, relevance: 0.65.
+- Suggested action: clone_and_run
+- Matched keywords: RAG, agent, eval, github, github.com, open source, open-source, security
+
+##### 3. [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents)
 - Reading tier: clone_and_run
 - Source: GitHub AI Research Projects (aggregator; role=code_actionability)
 - Published: 2026-12-16T08:31:49+00:00
@@ -289,22 +320,6 @@
 - Why important to George: Reading tier: 克隆运行 editorial_priority: 0.21 按 GitHub 项目动作处理. personal: 0.64, relevance: 0.62.
 - Suggested action: clone_and_run
 - Matched keywords: RAG, agent, agentic, github, github.com, open-source
-
-##### 3. [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)
-- Reading tier: clone_and_run
-- Source: GitHub AI Research Projects (aggregator; role=code_actionability)
-- Published: 2026-12-20T19:52:46+00:00
-- Primary track: GitHub / 开源项目推荐
-- Secondary tags: 上下文压缩 / 长上下文 / 记忆, Benchmark / 数据集 / 评测, Agent Runtime / RL Infrastructure / Scheduling, 其他亮点, 工具库
-- Grounding level: repo README
-- Scores: personal=0.63, global=0.51, credibility=0.89, evidence=0.69, hype_risk=0.00, feedback=0.00
-- Project relevance: skyfs=0.00, schedagent=0.00, verl_infrastructure=0.00, embodied_intelligence=0.00
-- What it is: Shubhamsaboo/awesome-llm-apps: 开源项目, 方向为“GitHub / 开源项目推荐”; 主要线索: RAG, agent, eval, github.
-- Problem: 它关注“GitHub / 开源项目推荐”里的 RAG, agent, eval, github 等问题.
-- Method/contribution: 这是代码仓库条目; 优先检查 README, 示例, 许可证和是否有可复现实验入口.
-- Why important to George: Reading tier: 克隆运行 editorial_priority: 0.24 按 GitHub 项目动作处理. personal: 0.63, relevance: 0.65.
-- Suggested action: clone_and_run
-- Matched keywords: RAG, agent, eval, github, github.com, open source, open-source, security
 
 ### Paper-linked Repos
 ##### 1. [Paritok-official/paritok-4b-v1](https://github.com/Paritok-official/paritok-4b-v1)
@@ -371,35 +386,35 @@
 
 ## 7. University / Lab Radar
 
-- [Juno: a Volumetric Foundation Model for Breast MRI](https://arxiv.org/abs/2612.29117v1)
-  - 学校 / 实验室：Hugging Face
-  - 类型：paper
+- [Hardening Neural Networks for Space](https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/)
+  - 学校 / 实验室：UC Berkeley
+  - 类型：blog
   - 为什么值得关注：institution_signal 0.96，authority_score 0.96
-  - 与我的研究方向关系：具身智能 / VLA / 世界模型，personal 0.85
+  - 与我的研究方向关系：AI 系统 / HPC / 分布式训练与推理，personal 0.85
   - 建议行动：skim
-- [Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction](https://arxiv.org/abs/2612.28983)
-  - 学校 / 实验室：Hugging Face
-  - 类型：paper
+- [Learning Continually from Inference Compute](https://bair.berkeley.edu/blog/2026/12/21/population-serving/)
+  - 学校 / 实验室：UC Berkeley
+  - 类型：dataset
   - 为什么值得关注：institution_signal 0.96，authority_score 0.96
-  - 与我的研究方向关系：具身智能 / VLA / 世界模型，personal 0.84
-  - 建议行动：watch
+  - 与我的研究方向关系：Agent / 推理 / 推理时扩展 / 规划，personal 0.84
+  - 建议行动：skim
 - [How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference](https://bair.berkeley.edu/blog/2026/12/02/peel/)
   - 学校 / 实验室：UC Berkeley
   - 类型：blog
   - 为什么值得关注：institution_signal 0.96，authority_score 0.96
   - 与我的研究方向关系：具身智能 / VLA / 世界模型，personal 0.84
   - 建议行动：watch
-- [Giving robots a better feel for object manipulation](https://www.csail.mit.edu/news/giving-robots-better-feel-object-manipulation-0)
-  - 学校 / 实验室：MIT
-  - 类型：blog
+- [Native-RUA: Learning to Use Robots Beyond Action Policies](https://arxiv.org/abs/2612.28879)
+  - 学校 / 实验室：Hugging Face
+  - 类型：paper
+  - 为什么值得关注：institution_signal 0.96，authority_score 0.96
+  - 与我的研究方向关系：具身智能 / VLA / 世界模型，personal 0.83
+  - 建议行动：watch
+- [COMPASS: A Human-in-the-Loop Framework for Academic Advising in Computing](https://arxiv.org/abs/2612.32342v1)
+  - 学校 / 实验室：Meta AI
+  - 类型：paper
   - 为什么值得关注：institution_signal 0.96，authority_score 0.96
   - 与我的研究方向关系：具身智能 / VLA / 世界模型，personal 0.81
-  - 建议行动：watch
-- [Teaching AI to create visuals with more common sense](https://www.csail.mit.edu/news/teaching-ai-create-visuals-more-common-sense)
-  - 学校 / 实验室：MIT
-  - 类型：blog
-  - 为什么值得关注：institution_signal 0.96，authority_score 0.96
-  - 与我的研究方向关系：AI 系统 / HPC / 分布式训练与推理，personal 0.81
   - 建议行动：watch
 
 ## 8. Company Research Radar
@@ -441,16 +456,28 @@
 
 ## 11. Evergreen Classics
 
-### 1. [Tree of Thoughts](https://arxiv.org/abs/2305.10601)（2023）
-- 作者：Shunyu Yao、Dian Yu、Jeffrey Zhao、Izhak Shafran、Thomas L. Griffiths、Yuan Cao、Karthik Narasimhan
-- topic_tags：agents、planning
-- 关联方向：Agent / Reasoning / Inference-time Scaling / Planning
-- 为什么经典：Tree of Thoughts 把单一路径 CoT 扩展为可搜索、可回溯的思维树，适合连接今天关于自适应并行推理、搜索式规划和 agent reasoning 的工作。
-- 今日新论文继承了什么问题：BAIR at NeurIPS 2026 继承了经典 agent 论文中的问题：如何把推理、行动、工具调用和环境反馈组织成可检查的轨迹。
-- 它挑战了什么经典假设：它挑战固定单轨迹、人工指定控制流或只看任务成功率的假设，转向并行、自适应和轨迹级评估。
-- 它推进到什么新场景：新场景扩展到长程规划、agentic RL、支付/网页/GUI workflow 与并行推理执行。
+### 1. [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685)（2021）
+- 作者：Edward J. Hu、Yelong Shen、Phillip Wallis、Zeyuan Allen-Zhu、Yuanzhi Li、Shean Wang、Lu Wang、Weizhu Chen
+- topic_tags：model_distillation、model_compression、efficient_training
+- 关联方向：Model Distillation / Model Compression / Efficient Training
+- 为什么经典：LoRA 是低秩适配的代表工作，常被用来理解参数高效训练、压缩部署和小模型微调的工程取舍。
+- 今日新论文继承了什么问题：RAPID: Extreme KV Cache Compression At Near-Full Quality from the Context Alone 继承了经典压缩/蒸馏工作的问题：如何在更低计算成本下保留教师模型能力。
+- 它挑战了什么经典假设：它挑战只做 logits matching 或静态小模型压缩的假设，转向轨迹、扩散过程、排序一致性和部署约束。
+- 它推进到什么新场景：新场景扩展到 few-step diffusion、VLM 预训练、量化剪枝和推理服务优化。
 - 相关今日条目：
-  - [BAIR at NeurIPS 2026](https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/)（Embodied Intelligence / VLA / World Models；连接词：planning、reasoning、search）
+  - [RAPID: Extreme KV Cache Compression At Near-Full Quality from the Context Alone](https://arxiv.org/abs/2612.32443v1)（Compression / Reliability for AI Infrastructure；连接词：quantization）
+
+### 2. [Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401)（2020）
+- 作者：Patrick Lewis、Ethan Perez、Aleksandra Piktus、Fabio Petroni、Vladimir Karpukhin、Naman Goyal、Heinrich Kuttler、Mike Lewis 等
+- topic_tags：context_compression、long_context、nlp
+- 关联方向：Context Compression / Long Context / Memory、NLP
+- 为什么经典：RAG 把参数记忆和外部检索连接起来，是理解今天检索增强、agent memory、记忆有效性和上下文预算取舍的关键参照。
+- 今日新论文继承了什么问题：Modeling Temporal and Semantic Contradictions in Bangla YouTube Clickbait 延续了经典工作里的核心问题：有限上下文、外部记忆与状态复用如何支撑更长程的推理。
+- 它挑战了什么经典假设：它挑战的是静态检索、固定窗口或只读记忆的假设，转向会随新证据更新的工作记忆和缓存管理。
+- 它推进到什么新场景：新场景从语言建模推进到 agent memory、动态 workflow 和长上下文服务系统。
+- 预备知识：了解 seq2seq、dense retrieval 和生成式问答。
+- 相关今日条目：
+  - [Modeling Temporal and Semantic Contradictions in Bangla YouTube Clickbait](https://arxiv.org/abs/2612.32483v1)（Embodied Intelligence / VLA / World Models；连接词：summarization）
 
 ## 12. Feedback-Aware Recommendations
 
@@ -459,21 +486,21 @@
 ## 13. Source Health
 
 - OpenReview：错误（0 条） - 返回内容为空或不是合法 JSON: line 1 column 1 (char 0)
-- GitHub AI Research Projects：time budget exhausted（23 条） - 时间预算已耗尽 after 23 items
-- CMU AI：超时（0 条） - timeout after 25s
+- GitHub AI Research Projects：time budget exhausted（24 条） - 时间预算已耗尽 after 24 items
 - The Batch by DeepLearning.AI：错误（0 条） - 403 Client Error: Forbidden for url: https://www.deeplearning.ai/the-batch
+- Latent Space：0 items（0 条） - fetch completed with 0 items
 
 ## 14. Collection Notes
 
-- Generated at: 2026-12-21T01:32:49.850071+00:00
+- Generated at: 2026-12-22T03:30:49.447280+00:00
 - Source count: 31
-- Raw item count: 674
-- Dedup item count: 550
-- API requests total: 7
-- API requests by provider: deepseek:6, kimi:1
+- Raw item count: 675
+- Dedup item count: 558
+- API requests total: 5
+- API requests by provider: deepseek:4, kimi:1
 - Cache hits: 0
-- Cache misses: 6
-- Benchmark appendix: reports/appendix/2026-12-21-benchmarks.md
+- Cache misses: 4
+- Benchmark appendix: reports/appendix/2026-12-22-benchmarks.md
 
-- Report path: reports/daily/2026/12/2026-12-21.md
-- 上一份报告链接：reports/daily/2026/12/2026-12-20.md
+- Report path: reports/daily/2026/12/2026-12-22.md
+- 上一份报告链接：reports/daily/2026/12/2026-12-21.md
