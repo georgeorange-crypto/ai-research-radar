@@ -1,4 +1,4 @@
-# AI Research Radar - 2026-12-25
+# AI Research Radar - 2026-12-26
 
 - 研究画像：George Research Profile v2
 - 总结模式：单模型
@@ -16,40 +16,40 @@
 ## 0. 每日概览
 
 - 最重要方向：具身智能 / VLA / 世界模型
-- 必读数量：2（LiveDraft: Speculative Revision for Streaming Vision-Language Inference；When Models Prefer What Humans Strongly Reject: Revision in Open-Ended Domains）
-- 略读数量：8（Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs；BAIR at CDC 2026；Learning Continually from Inference Compute；Local Large Language Models on a Consumer Mac Approach Cloud Accuracy but Lag on Long Contexts；When Value Differences Lose Precision in Continuous-Time Reinforcement Learning）
-- 关注数量：12（BAIR at NeurIPS 2026；BAIR at CoRL 2026；MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction；Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation；Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE）
-- 关键词：nlp、agent、cs.CL、framework、language model、cs.LG、long-horizon、planning
-- 判断：今日主线：围绕《LiveDraft: Speculative Revision for Streaming Vision-Languag》展开，建议从其问题设定和可复现实验切入。
+- 必读数量：3（Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning；From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf；Rivus: Out of HBM? Serving Infinite Remote CPU KV Cache at Local GPU Speed）
+- 略读数量：8（Organizational AGI: From Autonomous Agents to Self-Evolving Organizations；Nesterov Policy Optimization；MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction；RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents；BAIR at CDC 2026）
+- 关注数量：12（BAIR at NeurIPS 2026；BAIR at CoRL 2026；MoRA-World: A World Robots Can Practice In；How Many Bits Does Intelligence Need? A Three-Term First-Principles Law Connecting Bit-Plane Arithmetic, Fisher Water-Filling, and Decision Flips；NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale）
+- 关键词：github、framework、agent、planning、architecture、cs.AI、nlp、optimization
+- 判断：今日主线：长上下文方向正在把上下文压缩、KV cache 复用和 agent 状态管理合并考虑。
 
 ## 1. 核心研究方向
 
 ### 1.1 AI 系统 / HPC / 分布式训练与推理
 
 #### 必读
-##### 1. [When Models Prefer What Humans Strongly Reject: Revision in Open-Ended Domains](https://arxiv.org/abs/2612.40127v1)
+##### 1. [Rivus: Out of HBM? Serving Infinite Remote CPU KV Cache at Local GPU Speed](https://arxiv.org/abs/2612.40458v1)
 - 阅读优先级：必读
-- 来源：arXiv AI/ML/NLP/Vision/Robotics（一手来源；角色=论文来源）
-- 发布时间：2026-12-24T00:55:27+00:00
+- 来源：arXiv Systems/HPC/GPU Data Path（一手来源；角色=论文来源）
+- 发布时间：2026-12-24T07:12:50+00:00
 - 主方向：AI 系统 / HPC / 分布式训练与推理
-- 次级标签：具身智能 / VLA / 世界模型、AI 基础设施压缩 / 可靠性、Agent 运行时 / RL 基础设施 / 调度、NLP
+- 次级标签：GPU 中心 I/O / 网络 / 存储、AI 基础设施压缩 / 可靠性、Agent 运行时 / RL 基础设施 / 调度、具身智能 / VLA / 世界模型
 - 依据层级：仅摘要
-- 评分：个人相关度=0.86，全局热度=0.44，可信度=1.00，证据强度=1.00，炒作风险=0.00，反馈=0.00
-- 项目相关性：skyfs=0.00、schedagent=0.00、verl_infrastructure=0.00、embodied_intelligence=0.00
-- 是什么：When Models Prefer What Humans Strongly Reject: Revision in Open-Ended Domains：研究论文，方向为“AI 系统 / HPC / 分布式训练与推理”；主要线索：AI systems、ai systems、cs.CL、cs.LG。
-- 问题：它关注“AI 系统 / HPC / 分布式训练与推理”里的 AI systems、ai systems、cs.CL、cs.LG 等问题。
-- 方法 / 贡献：摘要可确认它提出或引入了 AI systems、ai systems、cs.CL、cs.LG；具体训练设置、指标和消融细节需读原文确认。
-- 为什么对 George 重要：阅读优先级：必读 编辑优先级：0.81 今天安排深读。 个人相关度：0.86，研究相关度：1.00。
+- 评分：个人相关度=0.86，全局热度=0.50，可信度=1.00，证据强度=1.00，炒作风险=0.00，反馈=0.00
+- 项目相关性：skyfs=0.44、schedagent=0.00、verl_infrastructure=0.00、embodied_intelligence=0.00
+- 是什么：Rivus: Out of HBM? Serving Infinite Remote CPU KV Cache at Local GPU Speed：研究论文，方向为“AI 系统 / HPC / 分布式训练与推理”；主要线索：HPC、KV cache、RDMA、cluster。
+- 问题：它关注“AI 系统 / HPC / 分布式训练与推理”里的 HPC、KV cache、RDMA、cluster 等问题。
+- 方法 / 贡献：摘要可确认它提出或引入了 HPC、KV cache、RDMA、cluster；具体训练设置、指标和消融细节需读原文确认。
+- 为什么对 George 重要：阅读优先级：必读 编辑优先级：0.80 今天安排深读。 个人相关度：0.86，研究相关度：1.00。
 - 建议动作：读 PDF
-- 命中关键词：AI systems、ai systems、cs.CL、cs.LG、dataset、evaluation、language model、nlp
+- 命中关键词：HPC、KV cache、RDMA、cluster、cs.DC、cs.LG、cs.OS、data path
 
 #### 略读
 - 无。
 
 #### 关注
-- [Spikes as Needed: Energy-Efficient and Noise-Robust Distributed Neuromorphic Encoding](https://arxiv.org/abs/2612.40014v1) （关注；AI 系统 / HPC / 分布式训练与推理；个人相关度=0.83；全局热度=0.40；炒作风险=0.00）
+- [How Many Bits Does Intelligence Need? A Three-Term First-Principles Law Connecting Bit-Plane Arithmetic, Fisher Water-Filling, and Decision Flips](https://arxiv.org/abs/2612.40897v1) （关注；AI 系统 / HPC / 分布式训练与推理；个人相关度=0.84；全局热度=0.46；炒作风险=0.00）
+- [NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale](https://arxiv.org/abs/2612.41334v1) （关注；AI 系统 / HPC / 分布式训练与推理；个人相关度=0.84；全局热度=0.40；炒作风险=0.00）
 - [Hardening Neural Networks for Space](https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/) （关注；AI 系统 / HPC / 分布式训练与推理；个人相关度=0.83；全局热度=0.46；炒作风险=0.00）
-- [Scalable Decentralized Training on Heterogeneous GPU Clusters](https://arxiv.org/abs/2612.39911v1) （关注；AI 系统 / HPC / 分布式训练与推理；个人相关度=0.83；全局热度=0.39；炒作风险=0.00）
 
 ### 1.2 GPU 中心 I/O / 网络 / 存储
 
@@ -60,7 +60,7 @@
 - 无。
 
 #### 关注
-- [Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE](https://arxiv.org/abs/2612.37744) （关注；GPU 中心 I/O / 网络 / 存储；个人相关度=0.85；全局热度=0.45；炒作风险=0.00）
+- [TokenBox: Reusing Vision Tokens for Fast and Efficient VLM Serving](https://arxiv.org/abs/2612.40534v1) （关注；GPU 中心 I/O / 网络 / 存储；个人相关度=0.80；全局热度=0.50；炒作风险=0.00）
 - [SluiceKV: Coordinating KV Cache I/O and GPU Admission in LLM Serving](https://arxiv.org/abs/2612.39579v1) （关注；GPU 中心 I/O / 网络 / 存储；个人相关度=0.80；全局热度=0.50；炒作风险=0.00）
 - [Error Bounds Choose the Representation in Scientific Data Compression](https://arxiv.org/abs/2612.40040v1) （关注；GPU 中心 I/O / 网络 / 存储；个人相关度=0.77；全局热度=0.38；炒作风险=0.00）
 
@@ -73,7 +73,7 @@
 - 无。
 
 #### 关注
-- [DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts](https://arxiv.org/abs/2612.39741) （关注；AI 基础设施压缩 / 可靠性；个人相关度=0.81；全局热度=0.50；炒作风险=0.00）
+- [Patch-Conditioned Regression Recovery from Partial Success in Coding Agents](https://arxiv.org/abs/2612.41320v1) （关注；AI 基础设施压缩 / 可靠性；个人相关度=0.81；全局热度=0.39；炒作风险=0.00）
 - [SatToken: Reliability-Aware Token Communication for LEO Satellite-Ground Collaborative Inference](https://arxiv.org/abs/2612.39223v1) （关注；AI 基础设施压缩 / 可靠性；个人相关度=0.77；全局热度=0.38；炒作风险=0.00）
 - [Align to Cooperate: AI-RAN Coordination for Multi-Robot Spatial Alignment](https://arxiv.org/abs/2612.39240v1) （关注；AI 基础设施压缩 / 可靠性；个人相关度=0.76；全局热度=0.38；炒作风险=0.00）
 
@@ -86,82 +86,66 @@
 - 无。
 
 #### 关注
-- [Surrogate-Guided Measured Search for Cost-Efficient LLM Serving Configurations](https://arxiv.org/abs/2612.40066v1) （关注；Agent 运行时 / RL 基础设施 / 调度；个人相关度=0.85；全局热度=0.41；炒作风险=0.00）
-- [Agentic AI in Project Management](https://arxiv.org/abs/2612.40131v1) （关注；Agent 运行时 / RL 基础设施 / 调度；个人相关度=0.78；全局热度=0.42；炒作风险=0.00）
-- [Exact Information States for Bounded-Budget Multi-Agent Recovery and Fault-Support Attribution](https://arxiv.org/abs/2612.40230v1) （关注；Agent 运行时 / RL 基础设施 / 调度；个人相关度=0.74；全局热度=0.42；炒作风险=0.00）
+- 无。
 
 ### 1.5 具身智能 / VLA / 世界模型
 
 #### 必读
-##### 1. [LiveDraft: Speculative Revision for Streaming Vision-Language Inference](https://arxiv.org/abs/2612.40183v1)
+##### 1. [From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf](https://arxiv.org/abs/2612.40954)
 - 阅读优先级：必读
-- 来源：arXiv AI/ML/NLP/Vision/Robotics（一手来源；角色=论文来源）
-- 发布时间：2026-12-24T02:16:31+00:00
+- 来源：Hugging Face Daily Papers（聚合来源；角色=论文来源）
+- 发布时间：2026-12-23T19:00:00+00:00
 - 主方向：具身智能 / VLA / 世界模型
-- 次级标签：Agent 运行时 / RL 基础设施 / 调度、CV、NLP、Agent / 推理 / 推理时扩展 / 规划
+- 次级标签：AI 系统 / HPC / 分布式训练与推理、Benchmark / 数据集 / 评测、其他亮点、GitHub / 开源项目
 - 依据层级：仅摘要
-- 评分：个人相关度=0.85，全局热度=0.43，可信度=1.00，证据强度=1.00，炒作风险=0.00，反馈=0.00
+- 评分：个人相关度=0.87，全局热度=0.51，可信度=0.87，证据强度=0.85，炒作风险=0.00，反馈=0.00
 - 项目相关性：skyfs=0.00、schedagent=0.00、verl_infrastructure=0.00、embodied_intelligence=0.00
-- 是什么：LiveDraft: Speculative Revision for Streaming Vision-Language Inference：研究论文，方向为“具身智能 / VLA / 世界模型”；主要线索：GUI agent、VLM、cs.AI、cs.CL。
-- 问题：它关注“具身智能 / VLA / 世界模型”里的 GUI agent、VLM、cs.AI、cs.CL 等问题。
-- 方法 / 贡献：摘要可确认它提出或引入了 GUI agent、VLM、cs.AI、cs.CL；具体训练设置、指标和消融细节需读原文确认。
-- 为什么对 George 重要：阅读优先级：必读 编辑优先级：0.80 今天安排深读。 个人相关度：0.85，研究相关度：1.00。
+- 是什么：From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf：研究论文，方向为“具身智能 / VLA / 世界模型”；主要线索：AI systems、ai systems、embodied AI、github。
+- 问题：它关注“具身智能 / VLA / 世界模型”里的 AI systems、ai systems、embodied AI、github 等问题。
+- 方法 / 贡献：摘要可确认它提出或引入了 AI systems、ai systems、embodied AI、github；具体训练设置、指标和消融细节需读原文确认。
+- 为什么对 George 重要：阅读优先级：必读 编辑优先级：0.74 今天安排深读。 个人相关度：0.87，研究相关度：1.00。
 - 建议动作：读 PDF
-- 命中关键词：GUI agent、VLM、cs.AI、cs.CL、cs.CV、framework、github、inference
+- 命中关键词：AI systems、ai systems、benchmark、embodied AI、evaluation、github、humanoid、inference
 
 #### 略读
-##### 1. [When Value Differences Lose Precision in Continuous-Time Reinforcement Learning](https://arxiv.org/abs/2612.40149v1)
-- 阅读优先级：略读
-- 来源：arXiv AI/ML/NLP/Vision/Robotics（一手来源；角色=论文来源）
-- 发布时间：2026-12-24T01:28:18+00:00
-- 主方向：具身智能 / VLA / 世界模型
-- 次级标签：Agent 运行时 / RL 基础设施 / 调度、AI 系统 / HPC / 分布式训练与推理、AI 基础设施压缩 / 可靠性、GPU 中心 I/O / 网络 / 存储
-- 依据层级：仅摘要
-- 评分：个人相关度=0.81，全局热度=0.50，可信度=1.00，证据强度=1.00，炒作风险=0.00，反馈=0.00
-- 项目相关性：skyfs=0.00、schedagent=0.00、verl_infrastructure=0.00、embodied_intelligence=0.00
-- 是什么：When Value Differences Lose Precision in Continuous-Time Reinforcement Learning：研究论文，方向为“具身智能 / VLA / 世界模型”；主要线索：cs.AI、cs.LG、implementation、network。
-- 问题：它关注“具身智能 / VLA / 世界模型”里的 cs.AI、cs.LG、implementation、network 等问题。
-- 方法 / 贡献：方法细节未在摘要中充分展开，细节需读原文确认。
-- 为什么对 George 重要：阅读优先级：略读 编辑优先级：0.80 今天快速扫读。 个人相关度：0.81，研究相关度：0.92。
-- 建议动作：快速扫读
-- 命中关键词：cs.AI、cs.LG、implementation、network、nlp、reinforcement learning、robotics
+- 无。
 
 #### 关注
 - [BAIR at NeurIPS 2026](https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/) （关注；具身智能 / VLA / 世界模型；个人相关度=0.99；全局热度=0.45；炒作风险=0.00）
 - [BAIR at CoRL 2026](https://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/) （关注；具身智能 / VLA / 世界模型；个人相关度=0.97；全局热度=0.41；炒作风险=0.00）
-- [Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation](https://arxiv.org/abs/2612.37032) （关注；具身智能 / VLA / 世界模型；个人相关度=0.85；全局热度=0.49；炒作风险=0.00）
+- [MoRA-World: A World Robots Can Practice In](https://arxiv.org/abs/2612.40964) （关注；具身智能 / VLA / 世界模型；个人相关度=0.85；全局热度=0.52；炒作风险=0.00）
 
 ## 2. 支撑性 AI 基础方向
 
 ### 上下文 / 记忆
-- [DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction](https://arxiv.org/abs/2612.35478) （关注；上下文压缩 / 长上下文 / 记忆；个人相关度=0.71；全局热度=0.49；炒作风险=0.00）
-- [Session Master Kit: Running a Long-Lived Autonomous Loop](https://arxiv.org/abs/2612.39690) （关注；上下文压缩 / 长上下文 / 记忆；个人相关度=0.69；全局热度=0.49；炒作风险=0.00）
+- [DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction](https://arxiv.org/abs/2612.35478) （关注；上下文压缩 / 长上下文 / 记忆；个人相关度=0.69；全局热度=0.44；炒作风险=0.00）
 
 ### 通用 Agent / 推理
-- [MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction](https://arxiv.org/abs/2612.35593) （关注；Agent / 推理 / 推理时扩展 / 规划；个人相关度=0.87；全局热度=0.45；炒作风险=0.00）
-- [PiP-X revisited: Online global feedback motion planning in dynamic workspaces using forward reachable funnels](https://arxiv.org/abs/2612.40079v1) （关注；Agent / 推理 / 推理时扩展 / 规划；个人相关度=0.83；全局热度=0.39；炒作风险=0.00）
+- [What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast](https://arxiv.org/abs/2612.40749) （关注；Agent / 推理 / 推理时扩展 / 规划；个人相关度=0.76；全局热度=0.50；炒作风险=0.00）
 - [AI Agents Need Persistent Awareness, Not Just External Memory](https://machinelearning.apple.com/research/persistent-awareness-external-memory) （关注；Agent / 推理 / 推理时扩展 / 规划；个人相关度=0.74；全局热度=0.30；炒作风险=0.00）
+- [SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models](https://arxiv.org/abs/2612.33738) （关注；Agent / 推理 / 推理时扩展 / 规划；个人相关度=0.73；全局热度=0.48；炒作风险=0.00）
 
 ### 强化学习
 - [Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators](https://bair.berkeley.edu/blog/2026/12/13/fdfo/) （关注；RL；个人相关度=0.81；全局热度=0.45；炒作风险=0.00）
 
 ### 模型架构
 - [SAM 3D Body: Robust Full-Body Human Mesh Recovery](https://arxiv.org/abs/2602.15989) （归档；模型架构；个人相关度=0.55；全局热度=0.42；炒作风险=0.00）
-- [What Attention Attends to in Hyperbolic PDE Operator Learning with PITT](https://arxiv.org/abs/2612.39322) （归档；模型架构；个人相关度=0.50；全局热度=0.47；炒作风险=0.00）
+- [NVIDIA Releases New AI Models and Developer Tools to Advance Autonomous Vehicle Ecosystem](https://blogs.nvidia.com/blog/autonomous-vehicle-ecosystem-ai-models-developer-tools/) （归档；模型架构；个人相关度=0.44；全局热度=0.36；炒作风险=0.00）
 
 ### 多模态 / VLM / 计算机视觉
 - [Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization](https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/) （关注；CV；个人相关度=0.74；全局热度=0.43；炒作风险=0.00）
-- [OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild](https://arxiv.org/abs/2612.35372) （归档；CV；个人相关度=0.66；全局热度=0.46；炒作风险=0.00）
+- [Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding](https://arxiv.org/abs/2612.32047) （关注；CV；个人相关度=0.67；全局热度=0.43；炒作风险=0.00）
 
 ### NLP
-- [Make: Distributionally Robust Knowledge Editing under Multi-Agent Context Shift](https://arxiv.org/abs/2612.40208v1) （关注；NLP；个人相关度=0.64；全局热度=0.41；炒作风险=0.00）
-- [GraphRAG Without a Graph Database: Dual-Index Triplet Retrieval on a Standard Search Engine](https://arxiv.org/abs/2612.40121v1) （关注；NLP；个人相关度=0.58；全局热度=0.40；炒作风险=0.00）
+- [Clarification Timing under a Fixed Search Budget](https://arxiv.org/abs/2612.41080v1) （关注；NLP；个人相关度=0.65；全局热度=0.39；炒作风险=0.00）
+- [Decomposing the Residue of Deletion Requests in Agent Memory](https://arxiv.org/abs/2612.41075v1) （关注；NLP；个人相关度=0.62；全局热度=0.39；炒作风险=0.00）
 
 ### 开放世界 / 持续学习
 - 无。
 
 ### 模型蒸馏
-- [Domain Robust, Fast, And Compact Neural Language Models](https://arxiv.org/abs/2612.39947v1) （关注；模型蒸馏 / 模型压缩；个人相关度=0.81；全局热度=0.40；炒作风险=0.00）
+- [AXEL: Axial Attention with Centered Linear Compensation for Efficient Video Diffusion](https://arxiv.org/abs/2612.41284v1) （关注；模型蒸馏 / 模型压缩；个人相关度=0.79；全局热度=0.39；炒作风险=0.00）
+- [Knowledge Distillation as Conditional Generation](https://arxiv.org/abs/2507.14503) （关注；模型蒸馏 / 模型压缩；个人相关度=0.78；全局热度=0.50；炒作风险=0.00）
 - [LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration](https://arxiv.org/abs/2612.06318) （关注；模型蒸馏 / 模型压缩；个人相关度=0.68；全局热度=0.44；炒作风险=0.00）
 
 ## 3. 跨方向连接
@@ -177,7 +161,16 @@
 ## 4. Benchmark / 数据集 / 评测
 
 ### Core Benchmarks for My Research
-##### 1. [QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime](https://arxiv.org/abs/2612.40075v1)
+##### 1. [AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation](https://arxiv.org/abs/2612.41209v1)
+- 阅读层级：关注
+- 来源：arXiv AI/ML/NLP/Vision/Robotics
+- 证据来源：仅摘要
+- benchmark 评估什么能力：评估摘要中描述的任务能力；具体指标需打开原文确认。
+- 适合用于什么研究：适合用于评测协议、指标设计或负样本构造参考；是否纳入实验需看任务贴合度。
+- 可否作为实验基准：可以优先评估是否作为实验基准。
+- 建议行动：use_as_eval
+
+##### 2. [CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows](https://arxiv.org/abs/2612.41332v1)
 - 阅读层级：关注
 - 来源：arXiv AI/ML/NLP/Vision/Robotics
 - 证据来源：仅摘要
@@ -186,25 +179,7 @@
 - 可否作为实验基准：可以优先评估是否作为实验基准。
 - 建议行动：use_as_eval
 
-##### 2. [Motion-Equivariant Pseudo-Video Augmentation: Video-Style Generalization from a Single Static Polyp Dataset](https://arxiv.org/abs/2612.39286)
-- 阅读层级：关注
-- 来源：Hugging Face Daily Papers
-- 证据来源：仅摘要
-- benchmark 评估什么能力：评估摘要中描述的任务能力；具体指标需打开原文确认。
-- 适合用于什么研究：适合用于 agent evaluation / memory / long-horizon planning 相关实验。
-- 可否作为实验基准：可以优先评估是否作为实验基准。
-- 建议行动：use_as_eval
-
-##### 3. [RushHour: A Recovery Framework and Correctness Benchmark for LLM-Based Repair of HPC Workflows](https://arxiv.org/abs/2612.38027v1)
-- 阅读层级：关注
-- 来源：arXiv Systems/HPC/GPU Data Path
-- 证据来源：仅摘要
-- benchmark 评估什么能力：评估 agent 规划、执行或环境交互能力。
-- 适合用于什么研究：适合用于 agent evaluation / memory / long-horizon planning 相关实验。
-- 可否作为实验基准：可以优先评估是否作为实验基准。
-- 建议行动：use_as_eval
-
-##### 4. [Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms](https://arxiv.org/abs/2612.40053v1)
+##### 3. [DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support](https://arxiv.org/abs/2612.41344v1)
 - 阅读层级：关注
 - 来源：arXiv AI/ML/NLP/Vision/Robotics
 - 证据来源：仅摘要
@@ -213,17 +188,35 @@
 - 可否作为实验基准：可以优先评估是否作为实验基准。
 - 建议行动：use_as_eval
 
-##### 5. [EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works](https://arxiv.org/abs/2612.34004)
+##### 4. [FactorLLM1.0 Technical Report](https://arxiv.org/abs/2612.41077v1)
 - 阅读层级：关注
-- 来源：Hugging Face Daily Papers
+- 来源：arXiv AI/ML/NLP/Vision/Robotics
 - 证据来源：仅摘要
+- benchmark 评估什么能力：评估摘要中描述的任务能力；具体指标需打开原文确认。
+- 适合用于什么研究：适合用于评测协议、指标设计或负样本构造参考；是否纳入实验需看任务贴合度。
+- 可否作为实验基准：暂不作为核心基准，先保存评测协议和指标设计。
+- 建议行动：skim
+
+##### 5. [ASTRA-bench: Evaluating Tool-Use Agent Reasoning and Action Planning with Personal User Context](https://machinelearning.apple.com/research/astra-bench)
+- 阅读层级：关注
+- 来源：Apple Machine Learning Research
+- 证据来源：全文
 - benchmark 评估什么能力：评估 agent 规划、执行或环境交互能力。
 - 适合用于什么研究：适合用于 agent evaluation / memory / long-horizon planning 相关实验。
 - 可否作为实验基准：可以优先评估是否作为实验基准。
 - 建议行动：use_as_eval
 
 ### Interesting Benchmarks
-##### 1. ["Draw Me the Moon that Looks Like a Boat": Evaluating Visual Simile Canonicity in Text-to-Image Models](https://arxiv.org/abs/2612.39991v1)
+##### 1. [At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases](https://arxiv.org/abs/2612.41423v1)
+- 阅读层级：关注
+- 来源：arXiv AI/ML/NLP/Vision/Robotics
+- 证据来源：仅摘要
+- benchmark 评估什么能力：评估摘要中描述的任务能力；具体指标需打开原文确认。
+- 适合用于什么研究：适合用于评测协议、指标设计或负样本构造参考；是否纳入实验需看任务贴合度。
+- 可否作为实验基准：暂不作为核心基准，先保存评测协议和指标设计。
+- 建议行动：save
+
+##### 2. [Do Critical Questions Improve Argument Evaluation? An Experimental Study](https://arxiv.org/abs/2612.41090v1)
 - 阅读层级：关注
 - 来源：arXiv AI/ML/NLP/Vision/Robotics
 - 证据来源：仅摘要
@@ -232,16 +225,7 @@
 - 可否作为实验基准：暂不作为核心基准，先保存评测协议和指标设计。
 - 建议行动：skim
 
-##### 2. [Supernova: Scaling Vector Search Evaluation to 10 Billion Vectors](https://arxiv.org/abs/2612.37646v1)
-- 阅读层级：关注
-- 来源：arXiv Systems/HPC/GPU Data Path
-- 证据来源：仅摘要
-- benchmark 评估什么能力：评估摘要中描述的任务能力；具体指标需打开原文确认。
-- 适合用于什么研究：适合用于评测协议、指标设计或负样本构造参考；是否纳入实验需看任务贴合度。
-- 可否作为实验基准：暂不作为核心基准，先保存评测协议和指标设计。
-- 建议行动：skim
-
-##### 3. [Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space](https://arxiv.org/abs/2612.39846v1)
+##### 3. [Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots](https://arxiv.org/abs/2612.41439v1)
 - 阅读层级：关注
 - 来源：arXiv AI/ML/NLP/Vision/Robotics
 - 证据来源：仅摘要
@@ -250,16 +234,16 @@
 - 可否作为实验基准：暂不作为核心基准，先保存评测协议和指标设计。
 - 建议行动：skim
 
-##### 4. [NeuROAM: A Dataset for Large-Scale, Heterogeneous, Multi-Robot SLAM with Real Communication Measurements](https://arxiv.org/abs/2612.40204v1)
+##### 4. [Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space](https://arxiv.org/abs/2612.39846)
 - 阅读层级：关注
-- 来源：arXiv AI/ML/NLP/Vision/Robotics
+- 来源：Hugging Face Daily Papers
 - 证据来源：仅摘要
 - benchmark 评估什么能力：评估摘要中描述的任务能力；具体指标需打开原文确认。
 - 适合用于什么研究：适合用于评测协议、指标设计或负样本构造参考；是否纳入实验需看任务贴合度。
 - 可否作为实验基准：暂不作为核心基准，先保存评测协议和指标设计。
 - 建议行动：skim
 
-##### 5. [ASTRA-6D: A dual-scale synthetic and laboratory dataset for monocular and stereo spacecraft pose estimation](https://arxiv.org/abs/2612.40239v1)
+##### 5. [eCREAM-medCorpus-v1.1, a freely accessible dataset of 9.3 million clinical notes from emergency departments of five Italian hospitals](https://arxiv.org/abs/2612.41323v1)
 - 阅读层级：关注
 - 来源：arXiv AI/ML/NLP/Vision/Robotics
 - 证据来源：仅摘要
@@ -269,7 +253,7 @@
 - 建议行动：skim
 
 ### Other Benchmarks
-- 其余 9 个只进入附录标题列表：reports/appendix/2026-12-25-benchmarks.md
+- 其余 6 个只进入附录标题列表：reports/appendix/2026-12-26-benchmarks.md
 
 ## 5. GitHub / 开源项目
 
@@ -277,7 +261,7 @@
 ##### 1. [langgenius/dify](https://github.com/langgenius/dify)
 - 阅读优先级：克隆运行
 - 来源：GitHub AI Research Projects（聚合来源；角色=代码可操作性来源）
-- 发布时间：2026-12-25T02:39:16+00:00
+- 发布时间：2026-12-26T01:24:07+00:00
 - 主方向：GitHub / 开源项目推荐
 - 次级标签：Agent / 推理 / 推理时扩展 / 规划、上下文压缩 / 长上下文 / 记忆、Agent 运行时 / RL 基础设施 / 调度、工具库
 - 依据层级：仓库 README
@@ -293,7 +277,7 @@
 ##### 2. [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)
 - 阅读优先级：克隆运行
 - 来源：GitHub AI Research Projects（聚合来源；角色=代码可操作性来源）
-- 发布时间：2026-12-24T03:47:16+00:00
+- 发布时间：2026-12-25T21:16:05+00:00
 - 主方向：GitHub / 开源项目推荐
 - 次级标签：上下文压缩 / 长上下文 / 记忆、Benchmark / 数据集 / 评测、Agent 运行时 / RL 基础设施 / 调度、其他亮点、工具库
 - 依据层级：仓库 README
@@ -355,38 +339,24 @@
 - 建议动作：研读代码
 - 命中关键词：compression、environment、eval、github、github.com、image、inference、open-source
 
-##### 3. [HaiyangZheng/OWDFA-CAL](https://github.com/HaiyangZheng/OWDFA-CAL)
-- 阅读优先级：研读代码
+##### 3. [microsoft/MInference](https://github.com/microsoft/MInference)
+- 阅读优先级：克隆运行
 - 来源：GitHub AI Research Projects（聚合来源；角色=代码可操作性来源）
-- 发布时间：2026-10-27T13:16:28+00:00
+- 发布时间：2026-11-24T00:44:48+00:00
 - 主方向：GitHub / 开源项目推荐
-- 次级标签：工具库
+- 次级标签：上下文压缩 / 长上下文 / 记忆、模型架构、AI 系统 / HPC / 分布式训练与推理、其他亮点、工具库
 - 依据层级：仓库 README
-- 评分：个人相关度=0.55，全局热度=0.33，可信度=0.83，证据强度=0.69，炒作风险=0.00，反馈=0.00
+- 评分：个人相关度=0.64，全局热度=0.48，可信度=0.88，证据强度=0.69，炒作风险=0.00，反馈=0.00
 - 项目相关性：skyfs=0.00、schedagent=0.00、verl_infrastructure=0.00、embodied_intelligence=0.00
-- 是什么：HaiyangZheng/OWDFA-CAL：开源项目，方向为“GitHub / 开源项目推荐”；主要线索：framework、github、github.com、open-source。
-- 问题：它关注“GitHub / 开源项目推荐”里的 framework、github、github.com、open-source 等问题。
+- 是什么：microsoft/MInference：开源项目，方向为“GitHub / 开源项目推荐”；主要线索：attention、github、github.com、inference。
+- 问题：它关注“GitHub / 开源项目推荐”里的 attention、github、github.com、inference 等问题。
 - 方法 / 贡献：这是代码仓库条目；优先检查 README、示例、许可证和是否有可复现实验入口。
-- 为什么对 George 重要：阅读优先级：研读代码 编辑优先级：0.06 按 GitHub 项目动作处理。 个人相关度：0.55，研究相关度：0.57。
-- 建议动作：研读代码
-- 命中关键词：framework、github、github.com、open-source
+- 为什么对 George 重要：阅读优先级：克隆运行 编辑优先级：0.13 按 GitHub 项目动作处理。 个人相关度：0.64，研究相关度：0.65。
+- 建议动作：克隆运行
+- 命中关键词：attention、github、github.com、inference、long-context、open-source、release、sparse attention
 
 ### Evergreen Toolkits
-##### 1. [pieeg-club/EEG-with-JetsonNano](https://github.com/pieeg-club/EEG-with-JetsonNano)
-- 阅读优先级：保存
-- 来源：GitHub AI Research Projects（聚合来源；角色=代码可操作性来源）
-- 发布时间：2026-10-29T12:03:55+00:00
-- 主方向：GitHub / 开源项目推荐
-- 次级标签：其他亮点、工具库
-- 依据层级：仓库 README
-- 评分：个人相关度=0.55，全局热度=0.42，可信度=0.84，证据强度=0.69，炒作风险=0.00，反馈=0.00
-- 项目相关性：skyfs=0.00、schedagent=0.00、verl_infrastructure=0.00、embodied_intelligence=0.00
-- 是什么：pieeg-club/EEG-with-JetsonNano：开源项目，方向为“GitHub / 开源项目推荐”；主要线索：github、github.com、open-source、safety。
-- 问题：它关注“GitHub / 开源项目推荐”里的 github、github.com、open-source、safety 等问题。
-- 方法 / 贡献：这是代码仓库条目；优先检查 README、示例、许可证和是否有可复现实验入口。
-- 为什么对 George 重要：阅读优先级：保存 编辑优先级：0.08 按 GitHub 项目动作处理。 个人相关度：0.55，研究相关度：0.52。
-- 建议动作：保存
-- 命中关键词：github、github.com、open-source、safety
+- 今日无需要重复推荐的常青工具库。
 
 
 ## 6. 学者雷达
@@ -401,36 +371,36 @@
 
 ## 7. 高校 / 实验室雷达
 
+- [Organizational AGI: From Autonomous Agents to Self-Evolving Organizations](https://arxiv.org/abs/2612.31967)
+  - 学校 / 实验室：Hugging Face
+  - 类型：paper
+  - 为什么值得关注：institution_signal 0.96，authority_score 0.96
+  - 与我的研究方向关系：Agent / 推理 / 推理时扩展 / 规划，personal 0.89
+  - 建议行动：skim
 - [MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction](https://arxiv.org/abs/2612.35593)
   - 学校 / 实验室：Hugging Face
   - 类型：paper
   - 为什么值得关注：institution_signal 0.96，authority_score 0.96
   - 与我的研究方向关系：Agent / 推理 / 推理时扩展 / 规划，personal 0.87
-  - 建议行动：watch
-- [Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs](https://arxiv.org/abs/2612.39604)
-  - 学校 / 实验室：Hugging Face
-  - 类型：paper
-  - 为什么值得关注：institution_signal 0.96，authority_score 0.96
-  - 与我的研究方向关系：Agent / 推理 / 推理时扩展 / 规划，personal 0.86
   - 建议行动：skim
-- [Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation](https://arxiv.org/abs/2612.37032)
+- [From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf](https://arxiv.org/abs/2612.40954)
   - 学校 / 实验室：Hugging Face
   - 类型：paper
   - 为什么值得关注：institution_signal 0.96，authority_score 0.96
-  - 与我的研究方向关系：具身智能 / VLA / 世界模型，personal 0.85
-  - 建议行动：watch
-- [Roll-JEPA: Compressing the World Without Losing Control](https://arxiv.org/abs/2612.37438)
+  - 与我的研究方向关系：具身智能 / VLA / 世界模型，personal 0.87
+  - 建议行动：read_pdf
+- [Nesterov Policy Optimization](https://arxiv.org/abs/2612.41057)
   - 学校 / 实验室：Hugging Face
   - 类型：paper
   - 为什么值得关注：institution_signal 0.96，authority_score 0.96
-  - 与我的研究方向关系：具身智能 / VLA / 世界模型，personal 0.84
-  - 建议行动：watch
-- [How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference](https://bair.berkeley.edu/blog/2026/12/02/peel/)
-  - 学校 / 实验室：UC Berkeley
-  - 类型：blog
+  - 与我的研究方向关系：Agent / 推理 / 推理时扩展 / 规划，personal 0.87
+  - 建议行动：skim
+- [Rivus: Out of HBM? Serving Infinite Remote CPU KV Cache at Local GPU Speed](https://arxiv.org/abs/2612.40458v1)
+  - 学校 / 实验室：Harbin Institute of Technology
+  - 类型：paper
   - 为什么值得关注：institution_signal 0.96，authority_score 0.96
-  - 与我的研究方向关系：具身智能 / VLA / 世界模型，personal 0.84
-  - 建议行动：watch
+  - 与我的研究方向关系：AI 系统 / HPC / 分布式训练与推理，personal 0.86
+  - 建议行动：read_pdf
 
 ## 8. 公司研究雷达
 
@@ -471,28 +441,28 @@
 
 ## 11. 常青经典
 
-### 1. [Megatron-LM](https://arxiv.org/abs/1909.08053)（2019）
+### 1. [Tree of Thoughts](https://arxiv.org/abs/2305.10601)（2023）
+- 作者：Shunyu Yao、Dian Yu、Jeffrey Zhao、Izhak Shafran、Thomas L. Griffiths、Yuan Cao、Karthik Narasimhan
+- topic_tags：agents、planning
+- 关联方向：Agent / Reasoning / Inference-time Scaling / Planning
+- 为什么经典：Tree of Thoughts 把单一路径 CoT 扩展为可搜索、可回溯的思维树，适合连接今天关于自适应并行推理、搜索式规划和 agent reasoning 的工作。
+- 今日新论文继承了什么问题：Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning 继承了经典 agent 论文中的问题：如何把推理、行动、工具调用和环境反馈组织成可检查的轨迹。
+- 它挑战了什么经典假设：它挑战固定单轨迹、人工指定控制流或只看任务成功率的假设，转向并行、自适应和轨迹级评估。
+- 它推进到什么新场景：新场景扩展到长程规划、agentic RL、支付/网页/GUI workflow 与并行推理执行。
+- 相关今日条目：
+  - [Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning](https://arxiv.org/abs/2612.41432v1)（Embodied Intelligence / VLA / World Models；连接词：reasoning）
+
+### 2. [Megatron-LM](https://arxiv.org/abs/1909.08053)（2019）
 - 作者：Mohammad Shoeybi、Mostofa Patwary、Raul Puri、Patrick LeGresley、Jared Casper、Bryan Catanzaro
 - topic_tags：ai_systems、model_architecture
 - 关联方向：Model Architecture、Other Highlights
 - 为什么经典：Megatron-LM 是大模型并行训练系统的代表工作，适合放在今天 AI systems、serving、inference 和训练基础设施新闻旁边重读。
-- 今日新论文继承了什么问题：When Models Prefer What Humans Strongly Reject: Revision in Open-Ended Domains；LiveDraft: Speculative Revision for Streaming Vision-Language Inference 与这篇经典论文共享一个概念问题，而不仅是关键词重合。
+- 今日新论文继承了什么问题：From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf；Rivus: Out of HBM? Serving Infinite Remote CPU KV Cache at Local GPU Speed 与这篇经典论文共享一个概念问题，而不仅是关键词重合。
 - 它挑战了什么经典假设：需要阅读新论文后确认它是否改变了经典论文中的数据、模型或评估假设。
 - 它推进到什么新场景：暂时把它作为背景坐标，用来判断新工作是否只是换任务，还是确实推进了方法边界。
 - 相关今日条目：
-  - [When Models Prefer What Humans Strongly Reject: Revision in Open-Ended Domains](https://arxiv.org/abs/2612.40127v1)（AI Systems / HPC / Distributed Training & Inference；连接词：ai systems）
-  - [LiveDraft: Speculative Revision for Streaming Vision-Language Inference](https://arxiv.org/abs/2612.40183v1)（Embodied Intelligence / VLA / World Models；连接词：inference）
-
-### 2. [Learning Transferable Visual Models From Natural Language Supervision](https://arxiv.org/abs/2103.00020)（2021）
-- 作者：Alec Radford、Jong Wook Kim、Chris Hallacy、Aditya Ramesh、Gabriel Goh、Sandhini Agarwal、Girish Sastry、Amanda Askell 等
-- topic_tags：cv、nlp、learning_methods
-- 关联方向：CV、NLP、Learning Methods / Optimization / Representation Learning
-- 为什么经典：CLIP 是视觉语言对齐和开放词表识别的重要基线，适合连接今天的 open-vocabulary、multimodal 和 representation learning 工作。
-- 今日新论文继承了什么问题：LiveDraft: Speculative Revision for Streaming Vision-Language Inference 与这篇经典论文共享一个概念问题，而不仅是关键词重合。
-- 它挑战了什么经典假设：需要阅读新论文后确认它是否改变了经典论文中的数据、模型或评估假设。
-- 它推进到什么新场景：暂时把它作为背景坐标，用来判断新工作是否只是换任务，还是确实推进了方法边界。
-- 相关今日条目：
-  - [LiveDraft: Speculative Revision for Streaming Vision-Language Inference](https://arxiv.org/abs/2612.40183v1)（Embodied Intelligence / VLA / World Models；连接词：vision-language）
+  - [From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf](https://arxiv.org/abs/2612.40954)（Embodied Intelligence / VLA / World Models；连接词：ai systems、inference）
+  - [Rivus: Out of HBM? Serving Infinite Remote CPU KV Cache at Local GPU Speed](https://arxiv.org/abs/2612.40458v1)（AI Systems / HPC / Distributed Training & Inference；连接词：serving）
 
 ## 12. 反馈感知推荐
 
@@ -501,20 +471,20 @@
 ## 13. 来源健康状态
 
 - OpenReview：错误（0 条） - 返回内容为空或不是合法 JSON: line 1 column 1 (char 0)
-- GitHub AI Research Projects：time budget exhausted（26 条） - 时间预算已耗尽 after 26 items
+- GitHub AI Research Projects：time budget exhausted（25 条） - 时间预算已耗尽 after 25 items
 - The Batch by DeepLearning.AI：错误（0 条） - 403 Client Error: Forbidden for url: https://www.deeplearning.ai/the-batch
 
 ## 14. 采集说明
 
-- 生成时间：2026-12-25T02:46:32.728095+00:00
+- 生成时间：2026-12-26T02:34:26.211076+00:00
 - 来源数量：32
-- 原始条目数：692
-- 去重后条目数：575
+- 原始条目数：691
+- 去重后条目数：567
 - API 请求总数：2
 - 各供应商 API 请求数：deepseek:1, kimi:1
 - 缓存命中：0
-- 缓存未命中：6
-- Benchmark 附录：reports/appendix/2026-12-25-benchmarks.md
+- 缓存未命中：4
+- Benchmark 附录：reports/appendix/2026-12-26-benchmarks.md
 
-- 报告路径：reports/daily/2026/12/2026-12-25.md
-- 上一份报告链接：reports/daily/2026/12/2026-12-24.md
+- 报告路径：reports/daily/2026/12/2026-12-26.md
+- 上一份报告链接：reports/daily/2026/12/2026-12-25.md
