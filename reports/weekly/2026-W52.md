@@ -1,8 +1,8 @@
 # AI Research Radar Weekly - 2026-W52
 
 - 日期范围：2026-12-21 至 2026-12-27
-- 纳入日报：6 份
-- 跟踪条目：1581；MUST_READ 14；SKIM 38；ARCHIVE 334
+- 纳入日报：7 份
+- 跟踪条目：1582；MUST_READ 14；SKIM 38；ARCHIVE 335
 
 ## 本周最重要论文 / 动态
 - [BAIR at NeurIPS 2026](https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/)（MUST_READ，Embodied Intelligence / VLA / World Models，personal 0.99，global 0.45）
@@ -61,7 +61,7 @@
   - [Where Should a Financial Language Model Spend Its Compute?](https://arxiv.org/abs/2612.38272v1)
   - [Clarification Timing under a Fixed Search Budget](https://arxiv.org/abs/2612.41080v1)
   - [Detecting Social Bots Without Labeled Bot Accounts: Platform-Neutral, Language-Informed Behavioral Supervision](https://arxiv.org/abs/2612.35937v1)
-- CV：41 条进入跟踪；高频信号：video、image、visual、diffusion、framework、language model。
+- CV：42 条进入跟踪；高频信号：video、image、visual、diffusion、framework、language model。
   - [Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization](https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/)
   - [Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding](https://arxiv.org/abs/2612.32047)
   - [VOVR: Effective Vision-Only Video Restoration](https://arxiv.org/abs/2612.37737)

@@ -1,7 +1,7 @@
 # AI Research Radar Monthly - 2026-12
 
-- 纳入日报：24 份
-- 跟踪条目：4095；MUST_READ 47；SKIM 110；ARCHIVE 642
+- 纳入日报：25 份
+- 跟踪条目：4096；MUST_READ 47；SKIM 110；ARCHIVE 643
 - 本月高频主方向：Agent / Reasoning / Inference-time Scaling / Planning
 
 ## 本月最重要论文 / 动态
@@ -51,7 +51,7 @@
   - [Nesterov Policy Optimization](https://arxiv.org/abs/2612.41057)
   - [MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction](https://arxiv.org/abs/2612.35593)
   - [LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence](https://arxiv.org/abs/2612.16318)
-- CV：113 条进入跟踪；高频信号：image、video、visual、framework、language model、diffusion、multimodal、github。
+- CV：114 条进入跟踪；高频信号：image、video、visual、framework、language model、diffusion、multimodal、github。
   - [Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization](https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/)
   - [HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds](https://arxiv.org/abs/2612.22396)
   - [Resolving Set-Valued 3D Visual Grounding in 2D with One Vision-Language Model Call](https://arxiv.org/abs/2612.02382v1)
