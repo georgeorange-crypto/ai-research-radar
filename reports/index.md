@@ -2,6 +2,7 @@
 
 | 日期 | 今日 Must Read 数量 | 今日主要方向 | 链接 |
 |---|---:|---|---|
+| 2026-12-28 | 0 | Agent / Reasoning / Inference-time Scaling / Planning | [2026-12-28.md](daily/2026/12/2026-12-28.md) |
 | 2026-12-27 | 1 | Agent / Reasoning / Inference-time Scaling / Planning | [2026-12-27.md](daily/2026/12/2026-12-27.md) |
 | 2026-12-26 | 3 | Agent / Reasoning / Inference-time Scaling / Planning | [2026-12-26.md](daily/2026/12/2026-12-26.md) |
 | 2026-12-25 | 2 | Agent / Reasoning / Inference-time Scaling / Planning | [2026-12-25.md](daily/2026/12/2026-12-25.md) |

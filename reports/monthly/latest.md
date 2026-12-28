@@ -1,7 +1,7 @@
 # AI Research Radar Monthly - 2026-12
 
-- 纳入日报：25 份
-- 跟踪条目：4096；MUST_READ 47；SKIM 110；ARCHIVE 643
+- 纳入日报：26 份
+- 跟踪条目：4100；MUST_READ 47；SKIM 110；ARCHIVE 647
 - 本月高频主方向：Agent / Reasoning / Inference-time Scaling / Planning
 
 ## 本月最重要论文 / 动态
@@ -57,7 +57,7 @@
   - [Resolving Set-Valued 3D Visual Grounding in 2D with One Vision-Language Model Call](https://arxiv.org/abs/2612.02382v1)
   - [Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation](https://arxiv.org/abs/2612.26075)
   - [Code Any Shape: Feedforward 3D Program Generation from a Single Image](https://arxiv.org/abs/2612.11712)
-- Institutional Updates：112 条进入跟踪；高频信号：openai.com、deepmind.google、anthropic.com、research.google、meta.com、nvidia.com、partnership、apple.com。
+- Institutional Updates：113 条进入跟踪；高频信号：openai.com、deepmind.google、anthropic.com、research.google、meta.com、nvidia.com、partnership、apple.com。
   - [Introducing OpenAI Voyager](https://openai.com/index/voyager)
   - [OpenAI and AWS expand partnership at re:Invent](https://openai.com/index/openai-aws-reinvent-2026)
   - [Expanding our partnership with GSA to bring Claude to all levels of government](https://www.anthropic.com/news/expanding-partnership-gsa)
@@ -93,7 +93,7 @@
   - [Building Agentic Inference Platforms: The Case for Storage](https://arxiv.org/abs/2612.29155v1)
   - [Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving](https://arxiv.org/abs/2612.16457v1)
   - [Layer-first Prefix KV Cache Loading for Low-latency Inference on Huawei CloudMatrix](https://arxiv.org/abs/2612.05370v1)
-- Model Distillation / Model Compression / Efficient Training：35 条进入跟踪；高频信号：distillation、framework、language model、nlp、inference、image、cs.CL、robotics。
+- Model Distillation / Model Compression / Efficient Training：36 条进入跟踪；高频信号：distillation、framework、language model、inference、nlp、image、cs.CL、robotics。
   - [WaDi: Weight Direction-aware Distillation for Few-step Visual Generation](https://arxiv.org/abs/2612.12549)
   - [Where the Weights Are: Embedding-Aware Pruning, Distillation, and Quantization of BiLSTM Sentiment Classifiers for CPU Deployment](https://arxiv.org/abs/2612.11281v1)
   - [Domain Robust, Fast, And Compact Neural Language Models](https://arxiv.org/abs/2612.39947v1)
@@ -117,13 +117,13 @@
   - [Level of Detail Attention: Allocating Resolution Instead of Sparsity](https://arxiv.org/abs/2612.06330)
   - [Geometric Context Transformer for Streaming 3D Reconstruction](https://arxiv.org/abs/2604.14141)
   - [Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics](https://arxiv.org/abs/2612.25545)
-- RL：13 条进入跟踪；高频信号：reinforcement learning、rl、language model、alignment、grpo、benchmark、diffusion、framework。
+- RL：14 条进入跟踪；高频信号：reinforcement learning、rl、language model、alignment、framework、grpo、benchmark、diffusion。
   - [Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators](https://bair.berkeley.edu/blog/2026/12/13/fdfo/)
   - [Does Reinforcement-Learned Reasoning Make LLM Rerankers Generalise? A Reproducibility Study of Rank-R1](https://arxiv.org/abs/2612.36112v1)
   - [Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents](https://arxiv.org/abs/2612.35146)
   - [RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking](https://arxiv.org/abs/2612.29448)
   - [Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning](https://arxiv.org/abs/2612.26994)
-- Learning Methods / Optimization / Representation Learning：10 条进入跟踪；高频信号：optimization、gradient、nlp、robotics、stat.ML、framework、inference、apple.com。
+- Learning Methods / Optimization / Representation Learning：11 条进入跟踪；高频信号：gradient、optimization、nlp、robotics、stat.ML、framework、inference、apple.com。
   - [Interaction and Minimax Rates in Differentially Private Vertical Federated Linear Regression](https://arxiv.org/abs/2612.06230v1)
   - [ALBUM: Asset Localization By Unified Matching](https://arxiv.org/abs/2612.39740)
   - [Posterior Connections: A Geometric Framework for Maximum Marginal Likelihood Estimation](https://arxiv.org/abs/2612.07249v1)
