@@ -1,113 +1,117 @@
 # AI Research Radar Weekly - 2026-W53
 
 - 日期范围：2026-12-28 至 2027-01-03
-- 纳入日报：1 份
-- 跟踪条目：454；MUST_READ 0；SKIM 8；ARCHIVE 193
+- 纳入日报：2 份
+- 跟踪条目：653；MUST_READ 0；SKIM 13；ARCHIVE 222
 
 ## 本周最重要论文 / 动态
+- [BAIR at NeurIPS 2026](https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/)（SKIM，Embodied Intelligence / VLA / World Models，personal 0.99，global 0.45）
 - [MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction](https://arxiv.org/abs/2612.35593)（SKIM，Agent / Reasoning / Inference-time Scaling / Planning，personal 0.87，global 0.45）
 - [Nesterov Policy Optimization](https://arxiv.org/abs/2612.41057)（SKIM，Agent / Reasoning / Inference-time Scaling / Planning，personal 0.86，global 0.49）
 - [Organizational AGI: From Autonomous Agents to Self-Evolving Organizations](https://arxiv.org/abs/2612.31967)（SKIM，Agent / Reasoning / Inference-time Scaling / Planning，personal 0.86，global 0.50）
+- [Learning When to Invoke OSD: Selective Postprocessing for qLDPC Decoding](https://arxiv.org/abs/2612.42949v1)（SKIM，Compression / Reliability for AI Infrastructure，personal 0.83，global 0.41）
 - [RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents](https://arxiv.org/abs/2612.41368v1)（SKIM，Agent / Reasoning / Inference-time Scaling / Planning，personal 0.82，global 0.38）
 - [BAIR at CDC 2026](https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/)（SKIM，Agent / Reasoning / Inference-time Scaling / Planning，personal 0.82，global 0.42）
 - [Learning Continually from Inference Compute](https://bair.berkeley.edu/blog/2026/12/21/population-serving/)（SKIM，Agent / Reasoning / Inference-time Scaling / Planning，personal 0.82，global 0.50）
+- [Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback](https://arxiv.org/abs/2612.40783)（SKIM，Agent / Reasoning / Inference-time Scaling / Planning，personal 0.82，global 0.47）
+- [Convention Consistency Matters: Reliable Answer Selection in Financial Document Question Answering](https://arxiv.org/abs/2612.42942v1)（SKIM，Embodied Intelligence / VLA / World Models，personal 0.81，global 0.50）
+- [When Thought Takes Hold: Persistent Reasoning Memory for Long-Horizon LLM Agents](https://arxiv.org/abs/2612.42852v1)（SKIM，Agent / Reasoning / Inference-time Scaling / Planning，personal 0.80，global 0.39）
 - [HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models](https://arxiv.org/abs/2612.41283v1)（SKIM，Context Compression / Long Context / Memory，personal 0.80，global 0.36）
-- [GeoPlan: Geometric Foundation Model as a Planner](https://arxiv.org/abs/2612.41410v1)（SKIM，Agent / Reasoning / Inference-time Scaling / Planning，personal 0.75，global 0.36）
-- [BAIR at NeurIPS 2026](https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/)（WATCH，Embodied Intelligence / VLA / World Models，personal 0.99，global 0.45）
-- [BAIR at CoRL 2026](https://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/)（WATCH，Embodied Intelligence / VLA / World Models，personal 0.97，global 0.41）
-- [From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf](https://arxiv.org/abs/2612.40954)（WATCH，Embodied Intelligence / VLA / World Models，personal 0.86，global 0.47）
-- [Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning](https://arxiv.org/abs/2612.41432v1)（WATCH，Embodied Intelligence / VLA / World Models，personal 0.86，global 0.48）
 
 ## 分方向趋势
-- AI Systems / HPC / Distributed Training & Inference：112 条进入跟踪；高频信号：HPC、data path、systems、cs.DC、cs.LG、framework。
-  - [Rivus: Out of HBM? Serving Infinite Remote CPU KV Cache at Local GPU Speed](https://arxiv.org/abs/2612.40458v1)
-  - [How Many Bits Does Intelligence Need? A Three-Term First-Principles Law Connecting Bit-Plane Arithmetic, Fisher Water-Filling, and Decision Flips](https://arxiv.org/abs/2612.40897v1)
-  - [NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale](https://arxiv.org/abs/2612.41334v1)
-  - [Hardening Neural Networks for Space](https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/)
-  - [Teaching AI to create visuals with more common sense](https://www.csail.mit.edu/news/teaching-ai-create-visuals-more-common-sense)
-- Embodied Intelligence / VLA / World Models：102 条进入跟踪；高频信号：nlp、robotics、cs.AI、cs.CV、framework、language model。
+- Embodied Intelligence / VLA / World Models：186 条进入跟踪；高频信号：nlp、robotics、cs.CV、cs.AI、framework、language model。
   - [BAIR at NeurIPS 2026](https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/)
+  - [Convention Consistency Matters: Reliable Answer Selection in Financial Document Question Answering](https://arxiv.org/abs/2612.42942v1)
   - [BAIR at CoRL 2026](https://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/)
   - [From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf](https://arxiv.org/abs/2612.40954)
   - [Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning](https://arxiv.org/abs/2612.41432v1)
-  - [MoRA-World: A World Robots Can Practice In](https://arxiv.org/abs/2612.40964)
-- Other Highlights：49 条进入跟踪；高频信号：stanford.edu、cmu.edu、alignment、safety、microsoft.com、privacy。
+- AI Systems / HPC / Distributed Training & Inference：178 条进入跟踪；高频信号：HPC、data path、systems、cs.LG、cs.DC、framework。
+  - [NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale](https://arxiv.org/abs/2612.41334)
+  - [Rivus: Out of HBM? Serving Infinite Remote CPU KV Cache at Local GPU Speed](https://arxiv.org/abs/2612.40458v1)
+  - [How Many Bits Does Intelligence Need? A Three-Term First-Principles Law Connecting Bit-Plane Arithmetic, Fisher Water-Filling, and Decision Flips](https://arxiv.org/abs/2612.40897v1)
+  - [How Many Bits Does Intelligence Need? A Three-Term First-Principles Law Connecting Bit-Plane Arithmetic, Fisher Water-Filling, and Decision Flips](https://arxiv.org/abs/2612.40897v2)
+  - [Comparative Analysis of Large-Scale SVM Solvers: Convergence, Resource Consumption, and Energy Footprint](https://arxiv.org/abs/2612.42736v1)
+- Other Highlights：50 条进入跟踪；高频信号：stanford.edu、cmu.edu、alignment、safety、microsoft.com、privacy。
   - [MIT simulator lets users design wide range of functional soft robots](https://www.csail.mit.edu/news/mit-simulator-lets-users-design-wide-range-functional-soft-robots)
   - [Embedding-free topic discovery in Google Shopping](https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/)
   - [CSAIL's Daskalakis wins ACM Grace Murray Hopper Award](https://www.csail.mit.edu/news/csails-daskalakis-wins-acm-grace-murray-hopper-award)
   - [A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1)
   - [An update on OpenAI's approach to safety cases](https://openai.com/index/openai-safety-cases-update)
+- Agent / Reasoning / Inference-time Scaling / Planning：43 条进入跟踪；高频信号：reasoning、agent、language model、framework、agentic、environment。
+  - [MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction](https://arxiv.org/abs/2612.35593)
+  - [Nesterov Policy Optimization](https://arxiv.org/abs/2612.41057)
+  - [Organizational AGI: From Autonomous Agents to Self-Evolving Organizations](https://arxiv.org/abs/2612.31967)
+  - [RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents](https://arxiv.org/abs/2612.41368v1)
+  - [BAIR at CDC 2026](https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/)
 - Institutional Updates：43 条进入跟踪；高频信号：deepmind.google、anthropic.com、openai.com、research.google、nvidia.com、release。
   - [Introducing OpenAI Voyager](https://openai.com/index/voyager)
   - [Announcements](https://www.anthropic.com/news/announcements)
   - [Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)
   - [Animating worlds](https://openai.com/index/animating-worlds)
   - [GPT-Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics)
-- Agent / Reasoning / Inference-time Scaling / Planning：31 条进入跟踪；高频信号：reasoning、agent、language model、framework、agentic、environment。
-  - [MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction](https://arxiv.org/abs/2612.35593)
-  - [Nesterov Policy Optimization](https://arxiv.org/abs/2612.41057)
-  - [Organizational AGI: From Autonomous Agents to Self-Evolving Organizations](https://arxiv.org/abs/2612.31967)
-  - [RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents](https://arxiv.org/abs/2612.41368v1)
-  - [BAIR at CDC 2026](https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/)
-- Benchmark / Dataset / Evaluation：25 条进入跟踪；高频信号：benchmark、evaluation、nlp、cs.CL、agent、language model。
+- Benchmark / Dataset / Evaluation：37 条进入跟踪；高频信号：benchmark、evaluation、nlp、agent、cs.CL、language model。
+  - [Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents](https://arxiv.org/abs/2612.41890)
   - [AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation](https://arxiv.org/abs/2612.41209v1)
   - [CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows](https://arxiv.org/abs/2612.41332v1)
   - [DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support](https://arxiv.org/abs/2612.41344v1)
   - [At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases](https://arxiv.org/abs/2612.41423v1)
-  - [Do Critical Questions Improve Argument Evaluation? An Experimental Study](https://arxiv.org/abs/2612.41090v1)
-- GitHub / Open Source Projects：24 条进入跟踪；高频信号：github、github.com、open-source、agent、compression、RAG。
-  - [OpenMOSS/OpenETA](https://github.com/OpenMOSS/OpenETA)
-  - [ZipengWu365/TOMC](https://github.com/ZipengWu365/TOMC)
-  - [langgenius/dify](https://github.com/langgenius/dify)
-  - [OpenGVLab/VideoChat-Flash](https://github.com/OpenGVLab/VideoChat-Flash)
-  - [Chirsycy/CRPD-PCP](https://github.com/Chirsycy/CRPD-PCP)
-- CV：20 条进入跟踪；高频信号：video、image、language model、framework、visual、open-source。
+- CV：27 条进入跟踪；高频信号：video、image、language model、visual、diffusion、framework。
   - [Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization](https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/)
   - [Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding](https://arxiv.org/abs/2612.32047)
+  - [UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs](https://arxiv.org/abs/2612.40750)
   - [Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams](https://arxiv.org/abs/2612.12697)
   - [Nanolize Code with Agents](https://arxiv.org/abs/2612.10354)
-  - [Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](https://arxiv.org/abs/2612.15631)
-- NLP：20 条进入跟踪；高频信号：nlp、language model、cs.CL、robotics、princeton、agent。
+- GitHub / Open Source Projects：25 条进入跟踪；高频信号：github、github.com、open-source、agent、compression、RAG。
+  - [OpenMOSS/OpenETA](https://github.com/OpenMOSS/OpenETA)
+  - [ZipengWu365/TOMC](https://github.com/ZipengWu365/TOMC)
+  - [lucialuka/DroneLab](https://github.com/lucialuka/DroneLab)
+  - [langgenius/dify](https://github.com/langgenius/dify)
+  - [OpenGVLab/VideoChat-Flash](https://github.com/OpenGVLab/VideoChat-Flash)
+- NLP：23 条进入跟踪；高频信号：nlp、cs.CL、language model、robotics、princeton、agent。
   - [Clarification Timing under a Fixed Search Budget](https://arxiv.org/abs/2612.41080v1)
   - [Evolving Agent Expertise from Conversational Feedback](https://arxiv.org/abs/2612.41207v1)
   - [Decomposing the Residue of Deletion Requests in Agent Memory](https://arxiv.org/abs/2612.41075v1)
+  - [MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages](https://arxiv.org/abs/2612.27322)
   - [Silicon Politics: Predicting the Referendum Votes of Swiss Parliamentarians and Voters from Their Posts](https://arxiv.org/abs/2612.41197v1)
-  - [Right Rows, Wrong Rule? Testing Text-to-SQL Filters by Recombining Observed Values](https://arxiv.org/abs/2612.41206v1)
-- Compression / Reliability for AI Infrastructure：5 条进入跟踪；高频信号：recovery、resilience、HPC、cs.NI、data path、agent。
+- Compression / Reliability for AI Infrastructure：10 条进入跟踪；高频信号：cs.LG、nlp、recovery、robotics、cs.IT、compression。
+  - [Learning When to Invoke OSD: Selective Postprocessing for qLDPC Decoding](https://arxiv.org/abs/2612.42949v1)
+  - [HAPC: History-Aware Probe Correction for Query-Agnostic KV Cache Compression](https://arxiv.org/abs/2612.42997v1)
   - [Patch-Conditioned Regression Recovery from Partial Success in Coding Agents](https://arxiv.org/abs/2612.41320v1)
-  - [SatToken: Reliability-Aware Token Communication for LEO Satellite-Ground Collaborative Inference](https://arxiv.org/abs/2612.39223v1)
-  - [Align to Cooperate: AI-RAN Coordination for Multi-Robot Spatial Alignment](https://arxiv.org/abs/2612.39240v1)
-  - [Building planetary resilience against disease outbreaks](https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/)
-  - [Forgotten, or just hidden? Stress testing how AI models unlearn](https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/)
+  - [PinForge-QuasiQuant: GPU-Native DC-Centered Hadamard Lloyd-Max KV-Cache, Live 4K-16K transformers.Cache, and 36/36-Win Vector Compression](https://arxiv.org/abs/2612.42842v1)
+  - [A coding interpretation of the EM algorithm](https://arxiv.org/abs/2612.42895v1)
+- Agent Runtime / RL Infrastructure / Scheduling：8 条进入跟踪；高频信号：agent、microsoft.com、cs.AI、cs.LG、detection、framework。
+  - [CORVA: Contract-Orchestrated Visual Agents for Machine Learning Engineering](https://arxiv.org/abs/2612.42961v1)
+  - [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)
+  - [Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents](https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/)
+  - [Formally verifying agent-written full-stack web apps with PDD Kit](https://www.microsoft.com/en-us/research/blog/formally-verifying-agent-written-full-stack-web-apps-with-pdd-kit/)
+  - [Freehand: The Bitter Lesson Comes to Agent Harnesses](https://arxiv.org/abs/2612.02442)
+- GPU-Centric I/O / Networking / Storage：6 条进入跟踪；高频信号：HPC、cs.DC、data path、gpu、KV cache、language model。
+  - [Who Moved My Decode Memory? Recovering Lost KV Cache in Disaggregated LLM Serving](https://arxiv.org/abs/2612.41918v1)
+  - [TokenBox: Reusing Vision Tokens for Fast and Efficient VLM Serving](https://arxiv.org/abs/2612.40534v1)
+  - [SluiceKV: Coordinating KV Cache I/O and GPU Admission in LLM Serving](https://arxiv.org/abs/2612.39579v1)
+  - [Error Bounds Choose the Representation in Scientific Data Compression](https://arxiv.org/abs/2612.40040v1)
+  - [Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait](https://arxiv.org/abs/2612.40074)
 - Model Distillation / Model Compression / Efficient Training：5 条进入跟踪；高频信号：distillation、nlp、DMD、attention、cs.CV、diffusion。
   - [AXEL: Axial Attention with Centered Linear Compensation for Efficient Video Diffusion](https://arxiv.org/abs/2612.41284v1)
   - [Knowledge Distillation as Conditional Generation](https://arxiv.org/abs/2507.14503)
   - [Sheared LLaMA: Accelerating Language Model Pre-training via Structured Pruning](https://princeton-nlp.github.io/sheared-llama/)
   - [Native and Compact Structured Latents for 3D Generation](https://arxiv.org/abs/2512.14692)
   - [Rubrics as Privileged Information for Open-Ended Generation](https://machinelearning.apple.com/research/rubrics-privileged-information)
-- Agent Runtime / RL Infrastructure / Scheduling：5 条进入跟踪；高频信号：agent、microsoft.com、deepmind.google、security、openai.com。
-  - [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)
-  - [Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents](https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/)
-  - [Formally verifying agent-written full-stack web apps with PDD Kit](https://www.microsoft.com/en-us/research/blog/formally-verifying-agent-written-full-stack-web-apps-with-pdd-kit/)
-  - [Freehand: The Bitter Lesson Comes to Agent Harnesses](https://arxiv.org/abs/2612.02442)
-  - [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research)
 - Context Compression / Long Context / Memory：3 条进入跟踪；高频信号：attention、long-context、KV cache、VLM、alignment、architecture。
   - [HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models](https://arxiv.org/abs/2612.41283v1)
   - [Flash-Decoding for Long-Context Inference](https://princeton-nlp.github.io/flash-decoding/)
   - [Recent Developments in LLM Architectures: KV Sharing, mHC, and Compressed Attention](https://magazine.sebastianraschka.com/p/recent-developments-in-llm-architectures)
-- GPU-Centric I/O / Networking / Storage：3 条进入跟踪；高频信号：HPC、cs.DC、data path、gpu、KV cache、language model。
-  - [TokenBox: Reusing Vision Tokens for Fast and Efficient VLM Serving](https://arxiv.org/abs/2612.40534v1)
-  - [SluiceKV: Coordinating KV Cache I/O and GPU Admission in LLM Serving](https://arxiv.org/abs/2612.39579v1)
-  - [Error Bounds Choose the Representation in Scientific Data Compression](https://arxiv.org/abs/2612.40040v1)
-- RL：2 条进入跟踪；高频信号：framework、VLM、alignment、benchmark、berkeley.edu、dataset。
+- RL：3 条进入跟踪；高频信号：framework、reinforcement learning、VLM、alignment、benchmark、berkeley.edu。
   - [Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators](https://bair.berkeley.edu/blog/2026/12/13/fdfo/)
   - [Agent Lightning: Train ANY AI Agents with Reinforcement Learning](https://arxiv.org/abs/2508.03680)
+  - [SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos](https://arxiv.org/abs/2612.40950)
+- Model Architecture：3 条进入跟踪；高频信号：attention、framework、architecture、nvidia.com、research.google、transformer。
+  - [One Model to Rig Them All: Diverse Skeleton Rigging with UniRig](https://arxiv.org/abs/2504.12451)
+  - [NVIDIA Releases New AI Models and Developer Tools to Advance Autonomous Vehicle Ecosystem](https://blogs.nvidia.com/blog/autonomous-vehicle-ecosystem-ai-models-developer-tools/)
+  - [Supercharging transformer residual connections](https://research.google/blog/supercharging-transformer-residual-connections/)
 - Learning Methods / Optimization / Representation Learning：2 条进入跟踪；高频信号：gradient、evaluation、framework、optimization。
   - [Adaptive Gradient Descent Breaks the Silver Rate](https://arxiv.org/abs/2612.38130)
   - [PyTorch Distributed: Experiences on Accelerating Data Parallel Training](https://arxiv.org/abs/2006.15704)
-- Model Architecture：2 条进入跟踪；高频信号：architecture、nvidia.com、research.google、transformer。
-  - [NVIDIA Releases New AI Models and Developer Tools to Advance Autonomous Vehicle Ecosystem](https://blogs.nvidia.com/blog/autonomous-vehicle-ecosystem-ai-models-developer-tools/)
-  - [Supercharging transformer residual connections](https://research.google/blog/supercharging-transformer-residual-connections/)
 - Classic Papers Revisited：1 条进入跟踪；高频信号：foundational、microsoft.com。
   - [Research Shaping the Future of AI: Microsoft at NeurIPS 2026](https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/)
 
@@ -116,11 +120,11 @@
 - [langgenius/dify](https://github.com/langgenius/dify)（GitHub / Open Source Projects，stars 163842）
 - [langchain-ai/langchain](https://github.com/langchain-ai/langchain)（GitHub / Open Source Projects，stars 151264）
 - [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)（GitHub / Open Source Projects，stars 149670）
-- [browser-use/browser-use](https://github.com/browser-use/browser-use)（GitHub / Open Source Projects，stars 124522）
+- [browser-use/browser-use](https://github.com/browser-use/browser-use)（GitHub / Open Source Projects，stars 124604）
 
 ## 下周跟踪建议
-- 继续跟踪 AI Systems / HPC / Distributed Training & Inference：本周最强信号是 [Rivus: Out of HBM? Serving Infinite Remote CPU KV Cache at Local GPU Speed](https://arxiv.org/abs/2612.40458v1)。
 - 继续跟踪 Embodied Intelligence / VLA / World Models：本周最强信号是 [BAIR at NeurIPS 2026](https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/)。
+- 继续跟踪 AI Systems / HPC / Distributed Training & Inference：本周最强信号是 [NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale](https://arxiv.org/abs/2612.41334)。
 - 继续跟踪 Other Highlights：本周最强信号是 [MIT simulator lets users design wide range of functional soft robots](https://www.csail.mit.edu/news/mit-simulator-lets-users-design-wide-range-functional-soft-robots)。
-- 继续跟踪 Institutional Updates：本周最强信号是 [Introducing OpenAI Voyager](https://openai.com/index/voyager)。
 - 继续跟踪 Agent / Reasoning / Inference-time Scaling / Planning：本周最强信号是 [MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction](https://arxiv.org/abs/2612.35593)。
+- 继续跟踪 Institutional Updates：本周最强信号是 [Introducing OpenAI Voyager](https://openai.com/index/voyager)。
