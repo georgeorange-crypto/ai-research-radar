@@ -2,6 +2,7 @@
 
 | 日期 | 今日 Must Read 数量 | 今日主要方向 | 链接 |
 |---|---:|---|---|
+| 2027-01-02 | 1 | Agent / Reasoning / Inference-time Scaling / Planning | [2027-01-02.md](daily/2027/01/2027-01-02.md) |
 | 2027-01-01 | 3 | Agent / Reasoning / Inference-time Scaling / Planning | [2027-01-01.md](daily/2027/01/2027-01-01.md) |
 | 2026-12-31 | 1 | Embodied Intelligence / VLA / World Models | [2026-12-31.md](daily/2026/12/2026-12-31.md) |
 | 2026-12-30 | 3 | Agent / Reasoning / Inference-time Scaling / Planning | [2026-12-30.md](daily/2026/12/2026-12-30.md) |
